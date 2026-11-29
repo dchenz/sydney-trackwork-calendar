@@ -58,14 +58,6 @@ UID:e4bb9e70-c357-563c-952e-77d193a0c1d4
 URL:https://transportnsw.info/alerts/details#/ems-81962
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81536\n\nSaturday 28 and Sunday 29 November\nTrains may run to a changed timetable and stopping pattern.
-DTEND:20261129T125946Z
-DTSTART:20261127T150000Z
-SUMMARY:Trains may run to a changed timetable and stopping pattern
-UID:eaa30c4a-ffc7-5f16-b992-e701716d7f3d
-URL:https://transportnsw.info/alerts/details#/ems-81536
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81960\n\nTuesday 1 December\nFrom 10:30AM to 1:30PM\, buses replace trains between Leppington and Liverpool.\nTrains run between Liverpool and Schofields\, some to a changed timetable.
 DTEND:20261201T023020Z
 DTSTART:20261130T233000Z
