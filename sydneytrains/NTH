@@ -25,4 +25,12 @@ SUMMARY:Trains run between Hornsby and Central\, platforms 1-14 only\, and make 
 UID:294095a7-e308-5a3d-bef4-49b4980abbad
 URL:https://transportnsw.info/alerts/details#/ems-81968
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82665\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7:00AM Sunday\, buses replace trains between Rhodes and Central.\nTrains run to a changed timetable between Hornsby and Rhodes only.\nUse metro services between Epping and the City.
+DTEND:20261219T200038Z
+DTSTART:20261219T120000Z
+SUMMARY:Buses replace trains between Rhodes and Central
+UID:98960a75-03a8-59be-b468-35ffad9af4b6
+URL:https://transportnsw.info/alerts/details#/ems-82665
+END:VEVENT
 END:VCALENDAR

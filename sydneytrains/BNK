@@ -34,6 +34,22 @@ UID:a43e5800-2d57-5965-9dda-2ea0bd3392f7
 URL:https://transportnsw.info/alerts/details#/ems-82285
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82641\n\nSaturday 19 December \nFrom 6:30AM to 10:30AM\, most trains run to a changed timetable between Liverpool and Lidcombe\, and between Homebush and the City only.\nYou may need to change trains to continue your journey.\nT1 Western and T2 Leppington Line trains run between Lidcombe and the City.
+DTEND:20261218T233000Z
+DTSTART:20261218T193000Z
+SUMMARY:You may need to change trains to continue your journey
+UID:d87340da-2fa3-528b-b217-46f6a72478ee
+URL:https://transportnsw.info/alerts/details#/ems-82641
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82643\n\nSaturday 19 to Sunday 20 December \nFrom 11:00pm Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Liverpool and Lidcombe only.\n\nYou may need to change services to continue your journey.
+DTEND:20261219T200051Z
+DTSTART:20261219T120000Z
+SUMMARY:Buses replace trains between Olympic Park and Central
+UID:9015a1ca-5c61-576d-bb8b-d474cc652998
+URL:https://transportnsw.info/alerts/details#/ems-82643
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81933\n\nMonday 30 November and Tuesday 1 December\nNightly from 9:40PM to 1:30AM\, trains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nTrackwork also affects trains on other lines.
 DTEND:20261201T143000Z
 DTSTART:20261201T104000Z

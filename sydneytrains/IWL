@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81945\n\nTuesday 1 December\nFrom 10:30AM to 1:30PM\, buses replace trains between Leppington and Liverpool.\nTrains run to a changed timetable between Liverpool and the City via Granville.\nT8 Airport & South Line trains run between Glenfield and the City via the Airport.
-DTEND:20261201T023001Z
-DTSTART:20261130T233000Z
-SUMMARY:Buses replace trains between Leppington and Liverpool
-UID:4855cebd-14e9-5aa2-ba9b-efd258d819f2
-URL:https://transportnsw.info/alerts/details#/ems-81945
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82637\n\nSaturday 19 and Sunday 20 December\nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.\n\nFrom 11:00PM Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Macarthur and Olympic Park only.\nYou may need to change services to continue your journey.
+DTEND:20261220T125932Z
+DTSTART:20261218T150000Z
+SUMMARY:Buses replace trains between Leppington and Glenfield and some trains between Olympic Park and Central
+UID:b11056ff-af0c-5c94-8975-17469af76349
+URL:https://transportnsw.info/alerts/details#/ems-82637
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81943\n\nMonday 30 November and Tuesday 1 December\nNightly from 9:20PM to 1:30AM\, buses replace Inner West trains between Strathfield and Central. Express trains continue to run.\nTrains run to a changed timetable between Leppington and Olympic Park. Change trains at Lidcombe to continue your journey.\nT1 Western Line trains make extra stops at Flemington\, Homebush and Burwood. Some T9 Northern Line trains make extra stops at Croydon and Ashfield.\nTrackwork on the City Circle may also affect how you travel.\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
@@ -19,8 +19,8 @@ URL:https://transportnsw.info/alerts/details#/ems-81943
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
-DTEND:20261208T143000Z
-DTSTART:20261208T105000Z
+DTEND:20261207T143000Z
+DTSTART:20261207T105000Z
 SUMMARY:Buses replace trains between Leppington and Glenfield
 UID:9acfae5a-e39a-5727-97c4-4910bc52bb28
 URL:https://transportnsw.info/alerts/details#/ems-82280
@@ -59,8 +59,8 @@ URL:https://transportnsw.info/alerts/details#/ems-82276
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
-DTEND:20261207T143000Z
-DTSTART:20261207T105000Z
+DTEND:20261208T143000Z
+DTSTART:20261208T105000Z
 SUMMARY:Buses replace trains between Leppington and Glenfield
 UID:9acfae5a-e39a-5727-97c4-4910bc52bb28
 URL:https://transportnsw.info/alerts/details#/ems-82280

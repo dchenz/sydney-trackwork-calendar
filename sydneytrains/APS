@@ -41,4 +41,12 @@ SUMMARY:City Circle: Trains run in one direction only
 UID:dc960d28-3aaf-55e6-a135-7a9cdc9e05b0
 URL:https://transportnsw.info/alerts/details#/ems-82276
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82660\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Glenfield and Sydenham.\nTrains run to a changed timetable between:\n- Macarthur and the City via Granville\n- Wolli Creek and Central via the Airport\n- Sydenham and the City\nExpress buses also run between International Airport\, Domestic Airport and Sydenham.\n\nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Macarthur and Olympic Park only. Buses replace trains between Olympic Park and Central.
+DTEND:20261219T200011Z
+DTSTART:20261219T120000Z
+SUMMARY:Buses replace trains between Glenfield and Sydenham
+UID:88d25fe8-f382-53b4-bfae-38bc8af7b51b
+URL:https://transportnsw.info/alerts/details#/ems-82660
+END:VEVENT
 END:VCALENDAR

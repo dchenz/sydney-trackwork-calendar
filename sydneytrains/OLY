@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82656\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7:00AM Sunday\, buses replace trains between Olympic Park and Central.\nTrains run to a changed timetable between Olympic Park and Penrith or Macarthur.\nReplacement buses do not leave from Lidcombe.
+DTEND:20261219T200041Z
+DTSTART:20261219T120000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. Buses replace trains between Olympic Park and Central
+UID:e5001a12-2a16-584c-8a83-dd59deda9c07
+URL:https://transportnsw.info/alerts/details#/ems-82656
+END:VEVENT
+END:VCALENDAR
