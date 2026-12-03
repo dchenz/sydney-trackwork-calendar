@@ -2,22 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81981\n\nWednesday 2 and Thursday 3 December\nNightly from 9:50PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between South Coast Line stations and Central\, platforms 1-14.\nChange at Central for buses to Kings Cross\, Edgecliff and Bondi Junction or metro services to Martin Place.\nNightly from 10:40PM to 1:30AM\, trains do not stop at Wolli Creek but make an extra stop at Sydenham.\nBuses run between Sydenham and Wolli Creek.\nChange at Sydenham for a bus to Wolli Creek or change at Central for a T8 Airport train if you have luggage or accessibility needs.
-DTEND:20261202T143000Z
-DTSTART:20261202T105000Z
-SUMMARY:Buses replace trains between Central and Bondi Junction. Trains do not stop at Wolli Creek
-UID:f60247b5-c540-5e2a-a872-8786c79b3740
-URL:https://transportnsw.info/alerts/details#/ems-81981
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81981\n\nWednesday 2 and Thursday 3 December\nNightly from 9:50PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between South Coast Line stations and Central\, platforms 1-14.\nChange at Central for buses to Kings Cross\, Edgecliff and Bondi Junction or metro services to Martin Place.\nNightly from 10:40PM to 1:30AM\, trains do not stop at Wolli Creek but make an extra stop at Sydenham.\nBuses run between Sydenham and Wolli Creek.\nChange at Sydenham for a bus to Wolli Creek or change at Central for a T8 Airport train if you have luggage or accessibility needs.
-DTEND:20261203T143000Z
-DTSTART:20261203T105000Z
-SUMMARY:Buses replace trains between Central and Bondi Junction. Trains do not stop at Wolli Creek
-UID:f60247b5-c540-5e2a-a872-8786c79b3740
-URL:https://transportnsw.info/alerts/details#/ems-81981
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81985\n\nSaturday 5 December \nFrom 3AM to 11:30AM\, buses replace trains between Dapto\, Port Kembla and Sutherland.\nTrains run to a changed timetable between Bomaderry\, Kiama and Dapto\, and T4 Eastern Suburbs & Illawarra Line trains run between Sutherland and Bondi Junction.\nThe first train leaves Bondi Junction at 10:13\, Wollongong at 12:08\, arriving Kiama at 12:52.
 DTEND:20261205T003053Z
 DTSTART:20261204T160000Z
@@ -35,14 +19,6 @@ URL:https://transportnsw.info/alerts/details#/ems-82683
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82679\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall and Hurstville.\nTrains run between South Coast Line stations and Waterfall\, and between Hurstville and Bondi Junction\, to a changed timetable.
-DTEND:20261214T153000Z
-DTSTART:20261214T105000Z
-SUMMARY:Buses replace trains between Waterfall and Hurstville
-UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
-URL:https://transportnsw.info/alerts/details#/ems-82679
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82679\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall and Hurstville.\nTrains run between South Coast Line stations and Waterfall\, and between Hurstville and Bondi Junction\, to a changed timetable.
 DTEND:20261215T153000Z
 DTSTART:20261215T105000Z
 SUMMARY:Buses replace trains between Waterfall and Hurstville
@@ -50,12 +26,12 @@ UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
 URL:https://transportnsw.info/alerts/details#/ems-82679
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81983\n\nThursday 3 December\nFrom 9:20AM to 2:10PM\, buses replace trains between Port Kembla and Wollongong.\nBuses towards Wollongong may leave stations up to 15 minutes earlier than the normal train timetable.
-DTEND:20261203T040043Z
-DTSTART:20261202T220000Z
-SUMMARY:Buses replace trains between Port Kembla and Wollongong
-UID:96252202-83af-5ef4-9ced-14627556e952
-URL:https://transportnsw.info/alerts/details#/ems-81983
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82679\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall and Hurstville.\nTrains run between South Coast Line stations and Waterfall\, and between Hurstville and Bondi Junction\, to a changed timetable.
+DTEND:20261214T153000Z
+DTSTART:20261214T105000Z
+SUMMARY:Buses replace trains between Waterfall and Hurstville
+UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
+URL:https://transportnsw.info/alerts/details#/ems-82679
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82230\n\nFriday 11 December\nFrom 2:50PM\, buses replace trains from Wollongong to Bomaderry.\nFrom 3:50PM\, buses replace trains from Bomaderry to Wollongong.\nTrains run between Port Kembla\, Wollongong and Bondi Junction\, some to a changed timetable.\nBuses do not run to the train timetable. If connecting with trains at Wollongong\, you may need to catch an earlier bus to ensure you meet your train connection.

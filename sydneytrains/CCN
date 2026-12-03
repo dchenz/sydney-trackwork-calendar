@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81974\n\nWednesday 2 and Thursday 3 December\nNightly from 9:40PM to 2AM\, trains run between Central Coast & Newcastle Line stations and Hornsby only.\nChange at Hornsby to continue your journey.\nBuses replace T9 trains between Hornsby and Strathfield. T1 trains run between Hornsby and the City via Chatswood.\nExpress buses run between Hornsby and Strathfield.\nThursday and Friday\, buses replace the 01:47 Central to Newcastle Interchange service from Central to Hornsby. Replacement bus leaves Central at 1:23AM\, 24 minutes earlier than the normal train timetable\, to connect with this service at Hornsby.
-DTEND:20261202T150000Z
-DTSTART:20261202T104000Z
-SUMMARY:Trains run between Central Coast & Newcastle stations and Hornsby only
-UID:c2258481-4bf4-5a7b-8ee1-fdd66890894e
-URL:https://transportnsw.info/alerts/details#/ems-81974
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82675\n\nSaturday 19 to Sunday 20 December \nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Central Coast & Newcastle Line stations and Hornsby only.\nT1 North Shore Line trains run between Hornsby and Wynyard\, and T9 Northern Line trains run between Hornsby and Rhodes only.\nBuses replace trains between Rhodes and Central.\nUse metro services between Epping or Chatswood and the City.
 DTEND:20261219T200030Z
 DTSTART:20261219T120000Z
@@ -24,13 +16,5 @@ DTSTART:20261205T092000Z
 SUMMARY:Buses replace trains between Gosford and Hornsby
 UID:81fbd895-6338-538d-b07f-337826b41b85
 URL:https://transportnsw.info/alerts/details#/ems-81976
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81974\n\nWednesday 2 and Thursday 3 December\nNightly from 9:40PM to 2AM\, trains run between Central Coast & Newcastle Line stations and Hornsby only.\nChange at Hornsby to continue your journey.\nBuses replace T9 trains between Hornsby and Strathfield. T1 trains run between Hornsby and the City via Chatswood.\nExpress buses run between Hornsby and Strathfield.\nThursday and Friday\, buses replace the 01:47 Central to Newcastle Interchange service from Central to Hornsby. Replacement bus leaves Central at 1:23AM\, 24 minutes earlier than the normal train timetable\, to connect with this service at Hornsby.
-DTEND:20261203T150000Z
-DTSTART:20261203T104000Z
-SUMMARY:Trains run between Central Coast & Newcastle stations and Hornsby only
-UID:c2258481-4bf4-5a7b-8ee1-fdd66890894e
-URL:https://transportnsw.info/alerts/details#/ems-81974
 END:VEVENT
 END:VCALENDAR

@@ -3,14 +3,6 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82291\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Macarthur or Liverpool and Richmond.
-DTEND:20261207T143000Z
-DTSTART:20261207T105000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield
-UID:95db8346-33ad-5b32-b13e-b0144bb3fafa
-URL:https://transportnsw.info/alerts/details#/ems-82291
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82291\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Macarthur or Liverpool and Richmond.
 DTEND:20261208T143000Z
 DTSTART:20261208T105000Z
 SUMMARY:Buses replace trains between Leppington and Glenfield
@@ -18,17 +10,25 @@ UID:95db8346-33ad-5b32-b13e-b0144bb3fafa
 URL:https://transportnsw.info/alerts/details#/ems-82291
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82291\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Macarthur or Liverpool and Richmond.
+DTEND:20261207T143000Z
+DTSTART:20261207T105000Z
+SUMMARY:Buses replace trains between Leppington and Glenfield
+UID:95db8346-33ad-5b32-b13e-b0144bb3fafa
+URL:https://transportnsw.info/alerts/details#/ems-82291
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82293\n\nWednesday 9 and Thursday 10 December \nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and Richmond.
-DTEND:20261209T143000Z
-DTSTART:20261209T104000Z
+DTEND:20261210T143000Z
+DTSTART:20261210T104000Z
 SUMMARY:Buses replace trains between Leppington and Fairfield
 UID:e568fc4b-b1c8-5b35-88a2-88d8f8b97e07
 URL:https://transportnsw.info/alerts/details#/ems-82293
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82293\n\nWednesday 9 and Thursday 10 December \nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and Richmond.
-DTEND:20261210T143000Z
-DTSTART:20261210T104000Z
+DTEND:20261209T143000Z
+DTSTART:20261209T104000Z
 SUMMARY:Buses replace trains between Leppington and Fairfield
 UID:e568fc4b-b1c8-5b35-88a2-88d8f8b97e07
 URL:https://transportnsw.info/alerts/details#/ems-82293
@@ -48,13 +48,5 @@ DTSTART:20261218T150000Z
 SUMMARY:Buses replace trains between Leppington and Glenfield
 UID:9d5d0786-8bbb-5b4f-8407-9437bb36efd5
 URL:https://transportnsw.info/alerts/details#/ems-82648
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81962\n\nWednesday 2 and Thursday 3 December\nDaily from 10AM to 3PM\, trains run to a changed timetable between Schofields and Liverpool only.\nYou may need to change trains to continue your journey.
-DTEND:20261203T040000Z
-DTSTART:20261202T230000Z
-SUMMARY:Trains run to a changed timetable and stopping pattern
-UID:e4bb9e70-c357-563c-952e-77d193a0c1d4
-URL:https://transportnsw.info/alerts/details#/ems-81962
 END:VEVENT
 END:VCALENDAR

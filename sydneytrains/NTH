@@ -2,27 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81970\n\nWednesday 2 and Thursday 3 December\nNightly from 9:30PM to 2AM\, buses replace trains between Hornsby and Strathfield.\nTrains run between Strathfield and the City\, to a changed timetable.\nMetro services run between Epping and the City.
-DTEND:20261202T150000Z
-DTSTART:20261202T103000Z
-SUMMARY:Buses replace trains between Hornsby and Strathfield
-UID:21f42a34-f140-5415-b693-d68fffc79482
-URL:https://transportnsw.info/alerts/details#/ems-81970
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82665\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7:00AM Sunday\, buses replace trains between Rhodes and Central.\nTrains run to a changed timetable between Hornsby and Rhodes only.\nUse metro services between Epping and the City.
 DTEND:20261219T200038Z
 DTSTART:20261219T120000Z
 SUMMARY:Buses replace trains between Rhodes and Central
 UID:98960a75-03a8-59be-b468-35ffad9af4b6
 URL:https://transportnsw.info/alerts/details#/ems-82665
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81970\n\nWednesday 2 and Thursday 3 December\nNightly from 9:30PM to 2AM\, buses replace trains between Hornsby and Strathfield.\nTrains run between Strathfield and the City\, to a changed timetable.\nMetro services run between Epping and the City.
-DTEND:20261203T150000Z
-DTSTART:20261203T103000Z
-SUMMARY:Buses replace trains between Hornsby and Strathfield
-UID:21f42a34-f140-5415-b693-d68fffc79482
-URL:https://transportnsw.info/alerts/details#/ems-81970
 END:VEVENT
 END:VCALENDAR
