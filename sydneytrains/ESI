@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82289\n\nSaturday 12 and Sunday 13 December\nBuses replace trains between Cronulla and Sutherland.\nTrains run between Waterfall\, Sutherland and Bondi Junction\, some to a changed timetable.
-DTEND:20261213T125940Z
-DTSTART:20261211T150000Z
-SUMMARY:Buses replace trains between Cronulla and Sutherland
-UID:7f90191b-9418-5437-9a18-558af0a76750
-URL:https://transportnsw.info/alerts/details#/ems-82289
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82645\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall\, Cronulla and Hurstville.\nTrains run between Hurstville and Bondi Junction\, some to a changed timetable.
 DTEND:20261214T153000Z
 DTSTART:20261214T105000Z
@@ -18,12 +10,12 @@ UID:b5c762bb-7f9d-5c4e-9991-c6b70b9c8b46
 URL:https://transportnsw.info/alerts/details#/ems-82645
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81958\n\nSaturday 5 December\nFrom 3AM to 11:30AM\, buses replace trains between Waterfall and Sutherland.\nTrains run to a changed timetable between Cronulla\, Sutherland and Bondi Junction.
-DTEND:20261205T003052Z
-DTSTART:20261204T160000Z
-SUMMARY:Buses replace trains between Waterfall and Sutherland
-UID:5bdf61e2-4074-5437-899f-606ceff8cd29
-URL:https://transportnsw.info/alerts/details#/ems-81958
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82289\n\nSaturday 12 and Sunday 13 December\nBuses replace trains between Cronulla and Sutherland.\nTrains run between Waterfall\, Sutherland and Bondi Junction\, some to a changed timetable.
+DTEND:20261213T125940Z
+DTSTART:20261211T150000Z
+SUMMARY:Buses replace trains between Cronulla and Sutherland
+UID:7f90191b-9418-5437-9a18-558af0a76750
+URL:https://transportnsw.info/alerts/details#/ems-82289
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82645\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall\, Cronulla and Hurstville.\nTrains run between Hurstville and Bondi Junction\, some to a changed timetable.

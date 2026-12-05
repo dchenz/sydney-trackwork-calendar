@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81985\n\nSaturday 5 December \nFrom 3AM to 11:30AM\, buses replace trains between Dapto\, Port Kembla and Sutherland.\nTrains run to a changed timetable between Bomaderry\, Kiama and Dapto\, and T4 Eastern Suburbs & Illawarra Line trains run between Sutherland and Bondi Junction.\nThe first train leaves Bondi Junction at 10:13\, Wollongong at 12:08\, arriving Kiama at 12:52.
-DTEND:20261205T003053Z
-DTSTART:20261204T160000Z
-SUMMARY:Buses replace trains between Dapto\, Port Kembla and Sutherland
-UID:c99be217-4966-5818-9478-2110a7cab05f
-URL:https://transportnsw.info/alerts/details#/ems-81985
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82683\n\nSunday 20 December\nFrom 7:30AM to 11:30AM\, at Scarborough\, Wombarra and Coledale\, all trains leave from platform 1.\nFrom 12:00PM to 16:00PM\, at Coledale\, Wombarra and Scarborough\, all trains leave from platform 2.
 DTEND:20261220T050000Z
 DTSTART:20261219T203000Z
