@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81937\n\nSaturday 5 to Sunday 6 December\nFrom 8:40PM Saturday to 5AM Sunday\, buses replace trains between Berowra and Hornsby.\nTrains run to a changed timetable between Hornsby and Central.\nBuses also replace Central Coast & Newcastle Line trains between Gosford and Hornsby.
-DTEND:20261205T180043Z
-DTSTART:20261205T094000Z
-SUMMARY:T1 North Shore Line: Buses replace trains between Berowra and Hornsby
-UID:150bc085-0416-506b-9561-0e335df472e0
-URL:https://transportnsw.info/alerts/details#/ems-81937
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82628\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7am Sunday\, trains run between Berowra and Wynyard only.\nUse metro services between Chatswood and the City or change services at Wynyard to continue your journey.
 DTEND:20261219T200030Z
 DTSTART:20261219T120000Z

@@ -9,12 +9,4 @@ SUMMARY:Trains run between Central Coast & Newcastle Line stations and Hornsby o
 UID:c0788473-dfa8-51eb-8696-76a07ca50be2
 URL:https://transportnsw.info/alerts/details#/ems-82675
 END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81976\n\nSaturday 5 to Sunday 6 December\nFrom 8:20PM Saturday to 5AM Sunday\, buses replace trains between Gosford and Hornsby.\nTrains run to a changed timetable between Newcastle Interchange and Gosford.\nT1 North Shore and T9 Northern Line trains run between Hornsby and Central.
-DTEND:20261205T180034Z
-DTSTART:20261205T092000Z
-SUMMARY:Buses replace trains between Gosford and Hornsby
-UID:81fbd895-6338-538d-b07f-337826b41b85
-URL:https://transportnsw.info/alerts/details#/ems-81976
-END:VEVENT
 END:VCALENDAR
