@@ -34,14 +34,6 @@ UID:e568fc4b-b1c8-5b35-88a2-88d8f8b97e07
 URL:https://transportnsw.info/alerts/details#/ems-82293
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-81964\n\nSaturday 5 and Sunday 6 December\nBuses replace trains between Richmond and Granville.\nT2 Leppington & Inner West Line trains run between Leppington\, Granville and the City.
-DTEND:20261206T125934Z
-DTSTART:20261204T150000Z
-SUMMARY:Buses replace trains between Richmond and Granville
-UID:9c4ea017-02fc-5735-8592-efcf1e578396
-URL:https://transportnsw.info/alerts/details#/ems-81964
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82648\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Liverpool and Schofields.\nEarly morning and late-night trains run between Liverpool and Richmond.
 DTEND:20261220T125952Z
 DTSTART:20261218T150000Z
