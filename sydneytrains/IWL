@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82637\n\nSaturday 19 and Sunday 20 December\nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.\n\nFrom 11:00PM Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Macarthur and Olympic Park only.\nYou may need to change services to continue your journey.
-DTEND:20261220T125932Z
-DTSTART:20261218T150000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield and some trains between Olympic Park and Central
-UID:b11056ff-af0c-5c94-8975-17469af76349
-URL:https://transportnsw.info/alerts/details#/ems-82637
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
-DTEND:20261207T143000Z
-DTSTART:20261207T105000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield
-UID:9acfae5a-e39a-5727-97c4-4910bc52bb28
-URL:https://transportnsw.info/alerts/details#/ems-82280
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82282\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and the City\, and between Glenfield and the City via the Airport.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Lidcombe.
+DTEND:20261210T143000Z
+DTSTART:20261210T104000Z
+SUMMARY:Buses replace trains between Leppington and Fairfield
+UID:1b8af167-c4df-57b1-9594-d59937f596c1
+URL:https://transportnsw.info/alerts/details#/ems-82282
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82282\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and the City\, and between Glenfield and the City via the Airport.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Lidcombe.
@@ -26,20 +18,12 @@ UID:1b8af167-c4df-57b1-9594-d59937f596c1
 URL:https://transportnsw.info/alerts/details#/ems-82282
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82282\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and the City\, and between Glenfield and the City via the Airport.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Lidcombe.
-DTEND:20261210T143000Z
-DTSTART:20261210T104000Z
-SUMMARY:Buses replace trains between Leppington and Fairfield
-UID:1b8af167-c4df-57b1-9594-d59937f596c1
-URL:https://transportnsw.info/alerts/details#/ems-82282
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82276\n\nMonday 7 December\nFrom 9:50PM to 11:55PM\, trains run in one direction only\, from Central first stop Museum.\nFrom 11:55PM to 1:30AM\, trains run in one direction only\, from Central first stop Town Hall.\nTrains may start or end at Central\, run to a changed timetable or leave from different platforms.\nYou may need to change trains to continue your journey.
-DTEND:20261207T143039Z
-DTSTART:20261207T105000Z
-SUMMARY:City Circle: Trains run in one direction only
-UID:dc960d28-3aaf-55e6-a135-7a9cdc9e05b0
-URL:https://transportnsw.info/alerts/details#/ems-82276
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82637\n\nSaturday 19 and Sunday 20 December\nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.\n\nFrom 11:00PM Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Macarthur and Olympic Park only.\nYou may need to change services to continue your journey.
+DTEND:20261220T125932Z
+DTSTART:20261218T150000Z
+SUMMARY:Buses replace trains between Leppington and Glenfield and some trains between Olympic Park and Central
+UID:b11056ff-af0c-5c94-8975-17469af76349
+URL:https://transportnsw.info/alerts/details#/ems-82637
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
