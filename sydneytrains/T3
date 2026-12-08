@@ -2,6 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83155\n\nSaturday 26 to Monday 28 December \nBuses replace trains between Lidcombe and Olympic Park.\nTrains run to a changed timetable between:\n- Liverpool and Bankstown\n- Bankstown and Lidcombe\n- Olympic Park and the City\n\nChange at:\n- Bankstown for metro services to the City\, or\n- Lidcombe for buses to Olympic Park.
+DTEND:20261228T150058Z
+DTSTART:20261225T150000Z
+SUMMARY:Buses replace trains between Lidcombe and Olympic Park
+UID:7336cb43-c0b0-541d-bddf-fb4fcdd50559
+URL:https://transportnsw.info/alerts/details#/ems-83155
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83164\n\nSaturday 2 and Sunday 3 January \nBuses replace Inner West trains between Ashfield and Central. Express trains continue to run.\nTrains run to a changed timetable and stopping pattern between Leppington and Central\, platforms 1-14 via Granville or Regents Park.\nChange at Strathfield for trains to Burwood\, Croydon or Ashfield\, or buses if travelling to stations between Summer Hill and Macdonaldtown.\n\nDaily from 6:30AM to 8:00AM\, trains via Regents Park run between Leppington and Lidcombe only.\nSaturday from 8:00AM to 10:00AM\, trains run between Liverpool and Lidcombe only.\nChange trains to continue your journey.\n \nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
+DTEND:20270103T125949Z
+DTSTART:20270101T150000Z
+SUMMARY:Buses replace Inner West trains between Ashfield and Central. City Circle trackwork may also affect how you travel
+UID:28a4babd-d5bc-5cd1-a631-756527ca85b5
+URL:https://transportnsw.info/alerts/details#/ems-83164
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82287\n\nSaturday 12 December \nFrom 6:30AM to 10:30AM\, most trains run to a changed timetable between Liverpool and Lidcombe\, and between Homebush and the City only.\nYou may need to change trains to continue your journey.\nT1 Western and T2 Leppington Line trains run between Lidcombe and the City.
 DTEND:20261211T233000Z
 DTSTART:20261211T193000Z
@@ -34,11 +50,43 @@ UID:d87340da-2fa3-528b-b217-46f6a72478ee
 URL:https://transportnsw.info/alerts/details#/ems-82641
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83157\n\nTuesday 29 December \nFrom 9:20PM to 1:30AM\, buses replace Inner West trains between Strathfield and Central. Express trains continue to run.\nTrains run to a changed timetable between Liverpool and Lidcombe. Change trains to continue your journey.\nT1 Western Line trains make extra stops at Flemington\, Homebush and Burwood.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
+DTEND:20261229T143015Z
+DTSTART:20261229T102000Z
+SUMMARY:Buses replace Inner West trains between Strathfield and Central. Trains run to a changed stopping pattern
+UID:bb85f949-0566-518f-a210-f36e085b2ad1
+URL:https://transportnsw.info/alerts/details#/ems-83157
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82643\n\nSaturday 19 to Sunday 20 December \nFrom 11:00pm Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Liverpool and Lidcombe only.\n\nYou may need to change services to continue your journey.
 DTEND:20261219T200051Z
 DTSTART:20261219T120000Z
 SUMMARY:Buses replace trains between Olympic Park and Central
 UID:9015a1ca-5c61-576d-bb8b-d474cc652998
 URL:https://transportnsw.info/alerts/details#/ems-82643
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
+DTEND:20270103T125948Z
+DTSTART:20270101T150000Z
+SUMMARY:City Circle: Trains do not run on the City Circle\, or between Central and Wynyard
+UID:101d7421-5862-507d-b705-36919510cfeb
+URL:https://transportnsw.info/alerts/details#/ems-83118
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83159\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, Inner West trains do not run. T1 Western or T9 Northern Line trains make extra stops at some stations between Lidcombe and Central\, to a changed timetable.\nTrains run between Liverpool and Lidcombe only. Change trains to continue your journey.\nYou will need to change trains if travelling to Museum\, St James or Circular Quay.
+DTEND:20261230T143006Z
+DTSTART:20261230T104000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. You may need to change trains
+UID:c2608b9b-299b-5462-aae7-72417cdf070c
+URL:https://transportnsw.info/alerts/details#/ems-83159
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83116\n\nTuesday 29 December \nFrom 9:40PM to 1:30AM\, trains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\nTrackwork also affects trains on other lines.
+DTEND:20261229T143034Z
+DTSTART:20261229T104000Z
+SUMMARY:City Circle: Trains do not run on the City Circle\, or between Central and Wynyard
+UID:a931f022-0129-5879-810a-a98750ccfda8
+URL:https://transportnsw.info/alerts/details#/ems-83116
 END:VEVENT
 END:VCALENDAR

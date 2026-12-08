@@ -9,4 +9,12 @@ SUMMARY:Trains run to a changed timetable and stopping pattern. Buses replace tr
 UID:e5001a12-2a16-584c-8a83-dd59deda9c07
 URL:https://transportnsw.info/alerts/details#/ems-82656
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83193\n\nSaturday 26 to Monday 28 December\nBuses replace trains between Olympic Park and Lidcombe\, continuing to Parramatta.\nTrains run between Olympic Park and the City.\nMonday from 9:40AM to 10:00PM\, buses replace trains between Olympic Park and Blacktown or Cabramatta via Granville.
+DTEND:20261228T150041Z
+DTSTART:20261225T150000Z
+SUMMARY:Buses replace trains between Olympic Park and Parramatta\, and some trains between Olympic Park and Blacktown or Cabramatta
+UID:102c06c4-d08b-57c9-880a-4ce49c0f9f1f
+URL:https://transportnsw.info/alerts/details#/ems-83193
+END:VEVENT
 END:VCALENDAR

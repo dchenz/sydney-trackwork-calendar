@@ -2,6 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82637\n\nSaturday 19 and Sunday 20 December\nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.\n\nFrom 11:00PM Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Macarthur and Olympic Park only.\nYou may need to change services to continue your journey.
+DTEND:20261220T125932Z
+DTSTART:20261218T150000Z
+SUMMARY:Buses replace trains between Leppington and Glenfield and some trains between Olympic Park and Central
+UID:b11056ff-af0c-5c94-8975-17469af76349
+URL:https://transportnsw.info/alerts/details#/ems-82637
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83146\n\nSaturday 26 to Monday 28 December\nBuses replace trains between Parramatta and Olympic Park.\n\nTrains run to a changed timetable between:\n- Leppington and Penrith\n- Liverpool and Richmond or Bankstown\n- Olympic Park and the City.\n\nChange at:\n- Glenfield for trains to the City via the Airport\n- Bankstown for metro services to the City\n- Parramatta for buses towards Olympic Park\, then trains from Olympic Park to the City.\n\nMonday from 9:40AM to 10:00PM\, buses replace trains between Cabramatta and Olympic Park via Granville.\nTrains run to a changed timetable between Leppington and Bankstown only.\n\nChange at:\n- Glenfield for trains to the City via the Airport\n- Cabramatta for buses to Olympic Park\n- Bankstown for metro services to the City.
+DTEND:20261228T150009Z
+DTSTART:20261225T150000Z
+SUMMARY:Buses replace trains between Parramatta and Olympic Park\, and some trains between Cabramatta and Olympic Park
+UID:53620851-f702-5002-b569-e694f55c65d3
+URL:https://transportnsw.info/alerts/details#/ems-83146
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82282\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and the City\, and between Glenfield and the City via the Airport.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Lidcombe.
 DTEND:20261210T143000Z
 DTSTART:20261210T104000Z
@@ -18,12 +34,20 @@ UID:1b8af167-c4df-57b1-9594-d59937f596c1
 URL:https://transportnsw.info/alerts/details#/ems-82282
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82637\n\nSaturday 19 and Sunday 20 December\nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.\n\nFrom 11:00PM Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Macarthur and Olympic Park only.\nYou may need to change services to continue your journey.
-DTEND:20261220T125932Z
-DTSTART:20261218T150000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield and some trains between Olympic Park and Central
-UID:b11056ff-af0c-5c94-8975-17469af76349
-URL:https://transportnsw.info/alerts/details#/ems-82637
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83153\n\nSaturday 2 and Sunday 3 January \nBuses replace Inner West trains between Ashfield and Central. Express trains continue to run.\nTrains run to a changed timetable and stopping pattern between Leppington and Central\, platforms 1-14 via Granville or Regents Park.\nChange at Strathfield for trains to Burwood\, Croydon or Ashfield\, or buses if travelling to stations between Summer Hill and Macdonaldtown.\n\nDaily from 6:30AM to 8:00AM\, trains via Regents Park run between Leppington and Lidcombe only. Change trains to continue your journey.\nSaturday from 8:00AM to 10:00AM\, T3 trains run between Liverpool and Lidcombe only.\n\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.
+DTEND:20270103T125952Z
+DTSTART:20270101T150000Z
+SUMMARY:Buses replace Inner West trains between Ashfield and Central. City Circle trackwork may also affect how you travel
+UID:02a8583c-d85d-566c-bed6-2faab1d25b4e
+URL:https://transportnsw.info/alerts/details#/ems-83153
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83151\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, Inner West trains do not run. T1 Western or T9 Northern Line trains make extra stops at some stations between Parramatta and Central\, to a changed timetable.\nTrains run between Leppington and Olympic Park. Change trains at Lidcombe to continue your journey.\nYou will need to change trains if travelling to Museum\, St James or Circular Quay.
+DTEND:20261230T143021Z
+DTSTART:20261230T104000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. You may need to change trains
+UID:5af660af-3148-554b-83ea-d718d762b20e
+URL:https://transportnsw.info/alerts/details#/ems-83151
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
@@ -32,5 +56,29 @@ DTSTART:20261208T105000Z
 SUMMARY:Buses replace trains between Leppington and Glenfield
 UID:9acfae5a-e39a-5727-97c4-4910bc52bb28
 URL:https://transportnsw.info/alerts/details#/ems-82280
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
+DTEND:20270103T125948Z
+DTSTART:20270101T150000Z
+SUMMARY:City Circle: Trains do not run on the City Circle\, or between Central and Wynyard
+UID:101d7421-5862-507d-b705-36919510cfeb
+URL:https://transportnsw.info/alerts/details#/ems-83118
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83149\n\nTuesday 29 December \nFrom 9:20PM to 1:30AM\, buses replace Inner West trains between Strathfield and Central. Express trains continue to run.\nTrains run to a changed timetable between Leppington and Olympic Park. Change trains at Lidcombe to continue your journey.\nT1 Western Line trains make extra stops at Flemington\, Homebush and Burwood.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
+DTEND:20261229T143019Z
+DTSTART:20261229T102000Z
+SUMMARY:Buses replace Inner West trains between Strathfield and Central. Trains run to a changed stopping pattern
+UID:464b6ab7-1a10-5af8-abc7-ae488f0c34a1
+URL:https://transportnsw.info/alerts/details#/ems-83149
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83116\n\nTuesday 29 December \nFrom 9:40PM to 1:30AM\, trains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\nTrackwork also affects trains on other lines.
+DTEND:20261229T143034Z
+DTSTART:20261229T104000Z
+SUMMARY:City Circle: Trains do not run on the City Circle\, or between Central and Wynyard
+UID:a931f022-0129-5879-810a-a98750ccfda8
+URL:https://transportnsw.info/alerts/details#/ems-83116
 END:VEVENT
 END:VCALENDAR
