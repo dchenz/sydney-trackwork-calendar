@@ -2,11 +2,27 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83244\n\nThursday 31 December\nBuses replace the 01:47 Central to Newcastle Interchange service from Central to Hornsby. Replacement buses leave Central at 01:21\, 26 minutes earlier than the normal train timetable.
+DTEND:20261230T150000Z
+DTSTART:20261230T140000Z
+SUMMARY:Buses replace the 01:47 Central to Newcastle Interchange service from Central to Hornsby
+UID:5c2d30a0-0b4d-5273-945f-db8711b97753
+URL:https://transportnsw.info/alerts/details#/ems-83244
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82675\n\nSaturday 19 to Sunday 20 December \nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Central Coast & Newcastle Line stations and Hornsby only.\nT1 North Shore Line trains run between Hornsby and Wynyard\, and T9 Northern Line trains run between Hornsby and Rhodes only.\nBuses replace trains between Rhodes and Central.\nUse metro services between Epping or Chatswood and the City.
 DTEND:20261219T200030Z
 DTSTART:20261219T120000Z
 SUMMARY:Trains run between Central Coast & Newcastle Line stations and Hornsby only
 UID:c0788473-dfa8-51eb-8696-76a07ca50be2
 URL:https://transportnsw.info/alerts/details#/ems-82675
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83242\n\nMonday 28 to Wednesday 30 December \nBuses replace trains between Newcastle Interchange and Hornsby.\nT1 North Shore and T9 Northern Line trains run between Hornsby and the City\, to a changed timetable.
+DTEND:20261230T150034Z
+DTSTART:20261227T150000Z
+SUMMARY:Buses replace trains between Newcastle Interchange and Hornsby
+UID:c331b251-882f-5fe1-a201-c9ecd0ad957b
+URL:https://transportnsw.info/alerts/details#/ems-83242
 END:VEVENT
 END:VCALENDAR

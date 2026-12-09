@@ -2,12 +2,36 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83260\n\nSaturday 2 January \nFrom 3:00AM to 11:30AM\, buses replace trains between Dapto\, Port Kembla and Sydenham.\nTrains run to a changed timetable between Bomaderry\, Kiama and Dapto.
+DTEND:20270102T003000Z
+DTSTART:20270101T160000Z
+SUMMARY:Buses replace some trains between Dapto\, Port Kembla and Sydenham
+UID:deb234a3-9ace-5d8f-a6ab-3bde4199d72e
+URL:https://transportnsw.info/alerts/details#/ems-83260
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83258\n\nSaturday 2 and Sunday 3 January       \nBuses replace trains between Waterfall and Sydenham.\nTrains run to a changed timetable between South Coast Line stations and Waterfall\, and T4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction.
+DTEND:20270103T125912Z
+DTSTART:20270101T150000Z
+SUMMARY:Buses replace trains between Waterfall and Sydenham
+UID:915f99c7-3008-578a-b768-ebd1f5bdd969
+URL:https://transportnsw.info/alerts/details#/ems-83258
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82683\n\nSunday 20 December\nFrom 7:30AM to 11:30AM\, at Scarborough\, Wombarra and Coledale\, all trains leave from platform 1.\nFrom 12:00PM to 16:00PM\, at Coledale\, Wombarra and Scarborough\, all trains leave from platform 2.
 DTEND:20261220T050000Z
 DTSTART:20261219T203000Z
 SUMMARY:At Scarborough\, Wombarra and Coledale\, trains leave from different platforms
 UID:f456b4e2-de99-5fb9-b2e9-839f48aaa68b
 URL:https://transportnsw.info/alerts/details#/ems-82683
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83252\n\nSaturday 26 December \nFrom 7:30AM to 11:30AM\, at Waterfall and Helensburgh\, all trains leave from platform 1.\nFrom 12:00PM to 4:00PM\, at Helensburgh and Waterfall\, all trains leave from platform 2.
+DTEND:20261226T050000Z
+DTSTART:20261225T203000Z
+SUMMARY:At Waterfall and Helensburgh\, trains leave from different platforms
+UID:685179a4-58bf-554d-9016-2d1dcf25e188
+URL:https://transportnsw.info/alerts/details#/ems-83252
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82679\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall and Hurstville.\nTrains run between South Coast Line stations and Waterfall\, and between Hurstville and Bondi Junction\, to a changed timetable.
@@ -24,6 +48,38 @@ DTSTART:20261214T105000Z
 SUMMARY:Buses replace trains between Waterfall and Hurstville
 UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
 URL:https://transportnsw.info/alerts/details#/ems-82679
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83262\n\nSunday 3 January \nFrom 2:20AM to 11:50AM\, buses replace trains between Bomaderry\, Port Kembla and Wollongong.\nTrains run between Wollongong and Waterfall only.\nThe 02:39 Kiama to Bondi Junction service will run up to 22 minutes earlier than the normal timetable from Kiama to Coniston\, then run to the normal timetable from Wollongong to Waterfall.\nThe first train leaves Wollongong at 11:05\, arriving Kiama at 11:47.
+DTEND:20270103T005000Z
+DTSTART:20270102T152000Z
+SUMMARY:Buses replace trains between Bomaderry and Wollongong
+UID:311754fe-df36-53c5-90dd-f5b430a37bab
+URL:https://transportnsw.info/alerts/details#/ems-83262
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83256\n\nMonday 28 to Wednesday 30 December \nBuses replace trains between Dapto\, Port Kembla and Sutherland.\nYou may need to change buses to continue your journey.\nTrains run between Bomaderry\, Kiama and Dapto\, and T4 Illawarra Line trains run between Waterfall and Bondi Junction\, to a changed timetable.
+DTEND:20261230T150055Z
+DTSTART:20261227T150000Z
+SUMMARY:Buses replace trains between Dapto\, Port Kembla and Sutherland
+UID:2534168c-6b19-5c7e-80fe-7923898386ce
+URL:https://transportnsw.info/alerts/details#/ems-83256
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83250\n\nMonday 21 December \nFrom 11:40PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between South Coast Line stations and Central\, platforms 1-14.
+DTEND:20261221T143006Z
+DTSTART:20261221T124000Z
+SUMMARY:Buses replace trains between Central and Bondi Junction
+UID:38fd45bc-0c39-5aca-9c49-5c170fc2c112
+URL:https://transportnsw.info/alerts/details#/ems-83250
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83254\n\nSunday 27 December \nFrom 7:30AM to 11:30AM\, at Helensburgh and Otford\, all trains leave from platform 1.\nFrom 12:00PM to 4:00PM\, at Otford and Helensburgh\, all trains leave from platform 2.
+DTEND:20261227T050000Z
+DTSTART:20261226T203000Z
+SUMMARY:At Helensburgh and Otford\, trains leave from different platforms
+UID:0e4e04b9-0162-51bc-9cd9-d368fc1bc0d2
+URL:https://transportnsw.info/alerts/details#/ems-83254
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82230\n\nFriday 11 December\nFrom 2:50PM\, buses replace trains from Wollongong to Bomaderry.\nFrom 3:50PM\, buses replace trains from Bomaderry to Wollongong.\nTrains run between Port Kembla\, Wollongong and Bondi Junction\, some to a changed timetable.\nBuses do not run to the train timetable. If connecting with trains at Wollongong\, you may need to catch an earlier bus to ensure you meet your train connection.

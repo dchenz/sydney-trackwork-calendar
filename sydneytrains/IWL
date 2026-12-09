@@ -50,14 +50,6 @@ UID:5af660af-3148-554b-83ea-d718d762b20e
 URL:https://transportnsw.info/alerts/details#/ems-83151
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82280\n\nMonday 7 and Tuesday 8 December \nNightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable and stopping pattern between Macarthur\, Glenfield and the City via Granville. You may need to change trains to continue your journey.\nBuses also replace T8 Airport & South Line trains between Glenfield and Sydenham.
-DTEND:20261208T143000Z
-DTSTART:20261208T105000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield
-UID:9acfae5a-e39a-5727-97c4-4910bc52bb28
-URL:https://transportnsw.info/alerts/details#/ems-82280
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
 DTEND:20270103T125948Z
 DTSTART:20270101T150000Z

@@ -2,11 +2,51 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83234\n\nTuesday 29 December \nFrom 9:30PM to 1:30AM\, trains run to a changed timetable between Hornsby and Central\, platforms 1-14 only.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
+DTEND:20261229T143034Z
+DTSTART:20261229T103000Z
+SUMMARY:Trains run between Hornsby and Central\, platforms 1-14 only. City Circle trackwork may affect how you travel
+UID:d0fc995c-26ea-5c97-854e-e96a9558676e
+URL:https://transportnsw.info/alerts/details#/ems-83234
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82665\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7:00AM Sunday\, buses replace trains between Rhodes and Central.\nTrains run to a changed timetable between Hornsby and Rhodes only.\nUse metro services between Epping and the City.
 DTEND:20261219T200038Z
 DTSTART:20261219T120000Z
 SUMMARY:Buses replace trains between Rhodes and Central
 UID:98960a75-03a8-59be-b468-35ffad9af4b6
 URL:https://transportnsw.info/alerts/details#/ems-82665
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83232\n\nMonday 21 and Tuesday 22 December \nNightly from 9:10PM to 1:30AM\, trains run between Berowra or Hornsby and Central\, platforms 1-14 only.\nFor travel to T1 North Shore Line stations change at Hornsby for replacement buses or use metro services from Epping or Central to Victoria Cross\, Crows Nest or Chatswood\, then change for replacement buses.
+DTEND:20261222T143000Z
+DTSTART:20261222T101000Z
+SUMMARY:Trains run between Berowra or Hornsby and Central\, platforms 1-14 only
+UID:17525a72-173b-59bd-9835-4d37e2cc724e
+URL:https://transportnsw.info/alerts/details#/ems-83232
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83232\n\nMonday 21 and Tuesday 22 December \nNightly from 9:10PM to 1:30AM\, trains run between Berowra or Hornsby and Central\, platforms 1-14 only.\nFor travel to T1 North Shore Line stations change at Hornsby for replacement buses or use metro services from Epping or Central to Victoria Cross\, Crows Nest or Chatswood\, then change for replacement buses.
+DTEND:20261221T143000Z
+DTSTART:20261221T101000Z
+SUMMARY:Trains run between Berowra or Hornsby and Central\, platforms 1-14 only
+UID:17525a72-173b-59bd-9835-4d37e2cc724e
+URL:https://transportnsw.info/alerts/details#/ems-83232
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83238\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and stopping pattern between Hornsby and Ashfield only.\nChange at:\n- Epping for metro services to T1 North Shore Line stations or the City\n- Strathfield for express trains to Central\, or buses if travelling to stations between Summer Hill and Macdonaldtown.\nRemain on the train for Burwood\, Croydon or Ashfield.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
+DTEND:20270103T125929Z
+DTSTART:20270101T150000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. City Circle trackwork may also affect how you travel
+UID:97d62cbd-12bf-51c5-8b7a-96a97c3d307e
+URL:https://transportnsw.info/alerts/details#/ems-83238
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83236\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, trains run to a changed timetable and stop at all stations between Ashfield and Macdonaldtown.
+DTEND:20261230T143000Z
+DTSTART:20261230T104000Z
+SUMMARY:Trains run to a changed timetable and make extra stops
+UID:5dbc6ec0-7de0-5240-8925-736259d3a9c2
+URL:https://transportnsw.info/alerts/details#/ems-83236
 END:VEVENT
 END:VCALENDAR

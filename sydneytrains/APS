@@ -2,20 +2,36 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83221\n\nTuesday 29 December \nFrom 9:30PM to 1:30AM\, trains via the Airport start and end at Central\, due to City Circle trackwork.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nT8 Airport & South Line trains do not run between Sydenham and the City. T4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction\, making extra stops at St Peters and Erskineville.
+DTEND:20261229T143016Z
+DTSTART:20261229T103000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern
+UID:441edae7-ff29-5db0-8c23-19989ddc9ed9
+URL:https://transportnsw.info/alerts/details#/ems-83221
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83225\n\nWednesday 30 December \nFrom 9:30PM to 1:30AM\, T8 Airport & South Line trains do not run between Sydenham and the City.\nT4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction\, making extra stops at St Peters and Erskineville.
+DTEND:20261230T143039Z
+DTSTART:20261230T103000Z
+SUMMARY:T8 trains between Sydenham and the City do not run. T4 trains make extra stops
+UID:f24384d2-6005-5792-a224-7ffa530033de
+URL:https://transportnsw.info/alerts/details#/ems-83225
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83230\n\nSaturday 2 and Sunday 3 January \nMost trains run to a changed timetable between Macarthur and Sydenham\, or between Revesby and Central via the Airport\, due to City Circle trackwork.\nChange at:\n- Revesby for trains to Central via the Airport\n- Sydenham for metro services to the City\, or T4 Eastern Suburbs Line trains towards Bondi Junction.\nEarly morning and late-night trains run between Macarthur and Central via the Airport\nT4 Eastern Suburbs Line trains make extra stops at St Peters and Erskineville.\nCity Circle and T4 Eastern Suburbs & Illawarra Line trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nBuses replace T4 Illawarra and South Coast Line trains between Cronulla\, Waterfall and Sydenham.\nChange at\n- Central or Sydenham\, not Wolli Creek\, for trains towards Bondi Junction\, or if you have luggage or accessibility needs\n- Wolli Creek or Sydenham for buses to T4 Illawarra and South Coast Line stations.
+DTEND:20270103T125915Z
+DTSTART:20270101T150000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. City Circle\, T4 and South Coast Line trackwork may affect how you travel
+UID:aaff97f6-e1da-51bd-95c3-2ef83f86b415
+URL:https://transportnsw.info/alerts/details#/ems-83230
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
 DTEND:20270103T125948Z
 DTSTART:20270101T150000Z
 SUMMARY:City Circle: Trains do not run on the City Circle\, or between Central and Wynyard
 UID:101d7421-5862-507d-b705-36919510cfeb
 URL:https://transportnsw.info/alerts/details#/ems-83118
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82222\n\nMonday 7 and Tuesday 8 December\nNightly from 9:30PM to 1:30AM\, buses replace trains between Glenfield and Sydenham.\nTrains run to a changed timetable between:\n- Macarthur and the City via Granville\n- Turrella and the City via the Airport\n- Sydenham and the City\nMonday from 9:50PM\, trains run between Turrella and Central only\, due to City Circle trackwork.
-DTEND:20261208T143000Z
-DTSTART:20261208T103000Z
-SUMMARY:Buses replace trains between Glenfield and Sydenham
-UID:ec39e70a-af37-5fdd-bb9e-2065fac13956
-URL:https://transportnsw.info/alerts/details#/ems-82222
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82660\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Glenfield and Sydenham.\nTrains run to a changed timetable between:\n- Macarthur and the City via Granville\n- Wolli Creek and Central via the Airport\n- Sydenham and the City\nExpress buses also run between International Airport\, Domestic Airport and Sydenham.\n\nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Macarthur and Olympic Park only. Buses replace trains between Olympic Park and Central.
