@@ -27,8 +27,8 @@ URL:https://transportnsw.info/alerts/details#/ems-83130
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82278\n\nWednesday 9 and Thursday 10 December\nNightly from 9:20PM to 1:30AM\, trains may run to a changed timetable and make extra stops at some stations between Seven Hills and Lidcombe.
-DTEND:20261209T143000Z
-DTSTART:20261209T102000Z
+DTEND:20261210T143000Z
+DTSTART:20261210T102000Z
 SUMMARY:T1 Western Line: Trains run to a changed timetable and make extra stops
 UID:ae758883-2ceb-565c-b067-8b3f56cd7604
 URL:https://transportnsw.info/alerts/details#/ems-82278
@@ -40,14 +40,6 @@ DTSTART:20261219T120000Z
 SUMMARY:T1 Western Line: Buses replace trains between Olympic Park and Central
 UID:b450de1a-9ea9-5144-9831-2838d98df7f0
 URL:https://transportnsw.info/alerts/details#/ems-82635
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82278\n\nWednesday 9 and Thursday 10 December\nNightly from 9:20PM to 1:30AM\, trains may run to a changed timetable and make extra stops at some stations between Seven Hills and Lidcombe.
-DTEND:20261210T143000Z
-DTSTART:20261210T102000Z
-SUMMARY:T1 Western Line: Trains run to a changed timetable and make extra stops
-UID:ae758883-2ceb-565c-b067-8b3f56cd7604
-URL:https://transportnsw.info/alerts/details#/ems-82278
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83130\n\nMonday 21 and Tuesday 22 December \nNightly from 9:50PM to 1:30AM\, trains run between Penrith and Central\, platforms 1-14 only\, due to T1 North Shore Line trackwork.\nIf travelling to T1 North Shore Line stations use metro services to Victoria Cross\, Crows Nest or Chatswood then change for replacement buses.

@@ -26,14 +26,6 @@ UID:e568fc4b-b1c8-5b35-88a2-88d8f8b97e07
 URL:https://transportnsw.info/alerts/details#/ems-82293
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82293\n\nWednesday 9 and Thursday 10 December \nNightly from 9:40PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run to a changed timetable between Fairfield and Richmond.
-DTEND:20261209T143000Z
-DTSTART:20261209T104000Z
-SUMMARY:Buses replace trains between Leppington and Fairfield
-UID:e568fc4b-b1c8-5b35-88a2-88d8f8b97e07
-URL:https://transportnsw.info/alerts/details#/ems-82293
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82648\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Liverpool and Schofields.\nEarly morning and late-night trains run between Liverpool and Richmond.
 DTEND:20261220T125952Z
 DTSTART:20261218T150000Z
@@ -43,16 +35,16 @@ URL:https://transportnsw.info/alerts/details#/ems-82648
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83178\n\nTuesday 29 and Wednesday 30 December\nNightly from 11:50PM to 1:30AM\, trains run to a changed timetable bet
-DTEND:20261230T143000Z
-DTSTART:20261230T125000Z
+DTEND:20261229T143000Z
+DTSTART:20261229T125000Z
 SUMMARY:You may need to change trains at Granville to continue your journey
 UID:9634396b-43ea-538a-8336-21f1a8fad5d6
 URL:https://transportnsw.info/alerts/details#/ems-83178
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83178\n\nTuesday 29 and Wednesday 30 December\nNightly from 11:50PM to 1:30AM\, trains run to a changed timetable bet
-DTEND:20261229T143000Z
-DTSTART:20261229T125000Z
+DTEND:20261230T143000Z
+DTSTART:20261230T125000Z
 SUMMARY:You may need to change trains at Granville to continue your journey
 UID:9634396b-43ea-538a-8336-21f1a8fad5d6
 URL:https://transportnsw.info/alerts/details#/ems-83178

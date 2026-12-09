@@ -27,14 +27,6 @@ URL:https://transportnsw.info/alerts/details#/ems-82287
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82285\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Liverpool and Lidcombe.\nTrains run between Lidcombe and the City\, to a changed timetable. You may need to change trains to continue your journey.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T2 Leppington & Inner West Line trains between Leppington and Fairfield or Granville\, and T6 Lidcombe & Bankstown Line trains between Bankstown and Lidcombe.
-DTEND:20261209T143000Z
-DTSTART:20261209T104000Z
-SUMMARY:Buses replace trains between Liverpool and Lidcombe
-UID:a43e5800-2d57-5965-9dda-2ea0bd3392f7
-URL:https://transportnsw.info/alerts/details#/ems-82285
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82285\n\nWednesday 9 and Thursday 10 December\nNightly from 9:40PM to 1:30AM\, buses replace trains between Liverpool and Lidcombe.\nTrains run between Lidcombe and the City\, to a changed timetable. You may need to change trains to continue your journey.\nSome Inner West trains run to a changed timetable between Olympic Park or Homebush and the City.\nBuses also replace T2 Leppington & Inner West Line trains between Leppington and Fairfield or Granville\, and T6 Lidcombe & Bankstown Line trains between Bankstown and Lidcombe.
 DTEND:20261210T143000Z
 DTSTART:20261210T104000Z
 SUMMARY:Buses replace trains between Liverpool and Lidcombe
