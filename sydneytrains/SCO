@@ -2,18 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83260\n\nSaturday 2 January \nFrom 3:00AM to 11:30AM\, buses replace trains between Dapto\, Port Kembla and Sydenham.\nTrains run to a changed timetable between Bomaderry\, Kiama and Dapto.
-DTEND:20270102T003000Z
-DTSTART:20270101T160000Z
-SUMMARY:Buses replace some trains between Dapto\, Port Kembla and Sydenham
-UID:deb234a3-9ace-5d8f-a6ab-3bde4199d72e
-URL:https://transportnsw.info/alerts/details#/ems-83260
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83258\n\nSaturday 2 and Sunday 3 January       \nBuses replace trains between Waterfall and Sydenham.\nTrains run to a changed timetable between South Coast Line stations and Waterfall\, and T4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction.
 DTEND:20270103T125912Z
 DTSTART:20270101T150000Z
-SUMMARY:Buses replace trains between Waterfall and Sydenham
+SUMMARY:Buses replace trains between Waterfall and Sydenham\, and some trains between Bomaderry\, Port Kembla and Sydenham
 UID:915f99c7-3008-578a-b768-ebd1f5bdd969
 URL:https://transportnsw.info/alerts/details#/ems-83258
 END:VEVENT
@@ -48,14 +40,6 @@ DTSTART:20261214T105000Z
 SUMMARY:Buses replace trains between Waterfall and Hurstville
 UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
 URL:https://transportnsw.info/alerts/details#/ems-82679
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83262\n\nSunday 3 January \nFrom 2:20AM to 11:50AM\, buses replace trains between Bomaderry\, Port Kembla and Wollongong.\nTrains run between Wollongong and Waterfall only.\nThe 02:39 Kiama to Bondi Junction service will run up to 22 minutes earlier than the normal timetable from Kiama to Coniston\, then run to the normal timetable from Wollongong to Waterfall.\nThe first train leaves Wollongong at 11:05\, arriving Kiama at 11:47.
-DTEND:20270103T005000Z
-DTSTART:20270102T152000Z
-SUMMARY:Buses replace trains between Bomaderry and Wollongong
-UID:311754fe-df36-53c5-90dd-f5b430a37bab
-URL:https://transportnsw.info/alerts/details#/ems-83262
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83256\n\nMonday 28 to Wednesday 30 December \nBuses replace trains between Dapto\, Port Kembla and Sutherland.\nYou may need to change buses to continue your journey.\nTrains run between Bomaderry\, Kiama and Dapto\, and T4 Illawarra Line trains run between Waterfall and Bondi Junction\, to a changed timetable.
