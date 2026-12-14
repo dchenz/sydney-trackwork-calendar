@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82289\n\nSaturday 12 and Sunday 13 December\nBuses replace trains between Cronulla and Sutherland.\nTrains run between Waterfall\, Sutherland and Bondi Junction\, some to a changed timetable.
-DTEND:20261213T125940Z
-DTSTART:20261211T150000Z
-SUMMARY:Buses replace trains between Cronulla and Sutherland
-UID:7f90191b-9418-5437-9a18-558af0a76750
-URL:https://transportnsw.info/alerts/details#/ems-82289
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83172\n\nSaturday 2 and Sunday 3 January \nBuses replace trains between Cronulla\, Waterfall and Sydenham.\nTrains run between Sydenham and Bondi Junction\, making extra stops at St Peters and Erskineville.\nMetro services run between Sydenham and the City.\n\nIf travelling to or from Sydney Airport you may need to change services to continue your journey.\n\nWolli Creek: Bus route 13T4 leaves from Wolli Creek Station. Bus route 7AT4 leaves from the Princess Highway.\nIf you have luggage or accessibility needs\, consider changing at Central\, not Wolli Creek.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use metro\, light rail\, local buses or walk.
 DTEND:20270103T125914Z
 DTSTART:20270101T150000Z
