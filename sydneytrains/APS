@@ -2,6 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83596\n\nMonday 4 to Friday 8 January \nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.\nTrackwork also affects trains on other lines\nTrains on some lines run to a Saturday timetable\, with changed stopping patterns.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nRead more about major trackwork on the Sydney Trains rail network during the h
+DTEND:20270108T150020Z
+DTSTART:20270103T150000Z
+SUMMARY:City Circle: Trains do not run to Circular Quay\, St James or Museum\, but run between Central and Wynyard
+UID:d99fff27-9482-51e4-9ea4-fc55ac713847
+URL:https://transportnsw.info/alerts/details#/ems-83596
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83598\n\nSaturday 9 and Sunday 10 January \nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel to:\n- City stations use metro\, light rail\, local buses or walk\n- T1 North Shore Line use metro\, then change for a replacement bus\n- T4 Eastern Suburbs Line use replacement buses\, or metro for Martin Place\n- T4 Illawarra Line use metro or replacement buses to Sydenham\, then change for a train.\nTrackwork also affects trains on other lines.
+DTEND:20270110T125914Z
+DTSTART:20270108T150000Z
+SUMMARY:City Circle: Trains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction
+UID:f93d36e3-2cee-58a1-9267-5c9fc47770db
+URL:https://transportnsw.info/alerts/details#/ems-83598
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83221\n\nTuesday 29 December \nFrom 9:30PM to 1:30AM\, trains via the Airport start and end at Central\, due to City Circle trackwork.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nT8 Airport & South Line trains do not run between Sydenham and the City. T4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction\, making extra stops at St Peters and Erskineville.
 DTEND:20261229T143016Z
 DTSTART:20261229T103000Z

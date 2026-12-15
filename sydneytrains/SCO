@@ -34,14 +34,6 @@ UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
 URL:https://transportnsw.info/alerts/details#/ems-82679
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82679\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall and Hurstville.\nTrains run between South Coast Line stations and Waterfall\, and between Hurstville and Bondi Junction\, to a changed timetable.
-DTEND:20261214T153000Z
-DTSTART:20261214T105000Z
-SUMMARY:Buses replace trains between Waterfall and Hurstville
-UID:fc0e7a37-bf1c-5b9c-8cd0-0002e6e2ef38
-URL:https://transportnsw.info/alerts/details#/ems-82679
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83256\n\nMonday 28 to Wednesday 30 December \nBuses replace trains between Dapto\, Port Kembla and Sutherland.\nYou may need to change buses to continue your journey.\nTrains run between Bomaderry\, Kiama and Dapto\, and T4 Illawarra Line trains run between Waterfall and Bondi Junction\, to a changed timetable.
 DTEND:20261230T150055Z
 DTSTART:20261227T150000Z
