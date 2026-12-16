@@ -26,19 +26,19 @@ UID:ccc6987c-2cbe-51ae-9e85-a858ed1f8620
 URL:https://transportnsw.info/alerts/details#/ems-83168
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83691\n\nSaturday 9 and Sunday 10 January  \nBuses replace trains between Sydenham\, Central and Bondi Junction.\nTrains run between Waterfall or Cronulla and Sydenham only. \nChange at:\n-     Wolli Creek for trains to Central via Sydney Airport\n-    Sydenham for metro services to Central\, Martin Place or Gadigal (Town Hall)\, or buses to St Peters\, Erskineville or Redfern\n-     Central for buses to Kings Cross and Edgecliff\, or metro services to Martin Place\n-    Gadigal for express buses from Town Hall to Bondi Junction\nReplacement buses do not leave from Martin Place Station\, use metro services. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
+DTEND:20270110T125900Z
+DTSTART:20270108T150000Z
+SUMMARY:Buses replace trains between Sydenham\, Central and Bondi Junction. City Circle trackwork may affect how you travel
+UID:b6fbfe78-6a8a-5b38-bb21-65cb2de52e1b
+URL:https://transportnsw.info/alerts/details#/ems-83691
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83166\n\nMonday 21 December \nFrom 11:40PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between Cronulla\, Waterfall and Central\, platforms 1-14.\nUse metro services between Sydenham or Central and Martin Place.\n\nThe last train leaves Bondi Junction at 23:55\, arriving Waterfall at 01:03.
 DTEND:20261221T143021Z
 DTSTART:20261221T124000Z
 SUMMARY:Buses replace trains between Central and Bondi Junction
 UID:6900f8b2-04ba-5307-b9f7-34bd5f50e997
 URL:https://transportnsw.info/alerts/details#/ems-83166
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82645\n\nMonday 14 and Tuesday 15 December \nNightly from 9:50PM to 2:30AM\, buses replace trains between Waterfall\, Cronulla and Hurstville.\nTrains run between Hurstville and Bondi Junction\, some to a changed timetable.
-DTEND:20261215T153000Z
-DTSTART:20261215T105000Z
-SUMMARY:Buses replace trains between Waterfall\, Cronulla and Hurstville
-UID:b5c762bb-7f9d-5c4e-9991-c6b70b9c8b46
-URL:https://transportnsw.info/alerts/details#/ems-82645
 END:VEVENT
 END:VCALENDAR

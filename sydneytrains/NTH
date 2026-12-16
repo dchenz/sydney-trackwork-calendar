@@ -42,6 +42,22 @@ UID:97d62cbd-12bf-51c5-8b7a-96a97c3d307e
 URL:https://transportnsw.info/alerts/details#/ems-83238
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83727\n\nSaturday 9 and Sunday 10 January   \nTrains run to a changed timetable between Hornsby and Central\, platforms 1-14.\nIf travelling to T1 North Shore Line stations change trains at Hornsby or use metro services from Epping or Central.\nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
+DTEND:20270110T125900Z
+DTSTART:20270108T150000Z
+SUMMARY:Trains run to a changed timetable between Hornsby and Central\, platforms 1-14. City Circle trackwork may affect how you travel
+UID:bdce21d5-af97-58a4-bb8c-3ff5a303ee6a
+URL:https://transportnsw.info/alerts/details#/ems-83727
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83723\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable with changed stopping patterns.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nIf travelling to T1 North Shore Line stations change trains at Hornsby as metro services from Epping may be busier than normal.\nMajor trackwork on the City Circle may also affect how you travel\nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns
+UID:3bdb235a-70d0-5666-b735-4d0bd53ead4a
+URL:https://transportnsw.info/alerts/details#/ems-83723
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83236\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, trains run to a changed timetable and stop at all stations between Ashfield and Macdonaldtown.
 DTEND:20261230T143000Z
 DTSTART:20261230T104000Z

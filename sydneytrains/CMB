@@ -34,6 +34,22 @@ UID:9634396b-43ea-538a-8336-21f1a8fad5d6
 URL:https://transportnsw.info/alerts/details#/ems-83178
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83706\n\nSaturday 9 and Sunday 10 January   \nBuses replace trains between Glenfield and Liverpool.\nTrains run to a changed timetable between Leppington and Glenfield\, and between Liverpool and Schofields or Richmond.
+DTEND:20270110T125900Z
+DTSTART:20270108T131000Z
+SUMMARY:Buses replace trains between Glenfield and Liverpool
+UID:4e623d84-4c1e-5bae-9f48-a320069a3813
+URL:https://transportnsw.info/alerts/details#/ems-83706
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83697\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable with changed stopping patterns.  \nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nWednesday and Thursday\, nightly from 9:50PM to 1:30AM\, buses replace trains between Leppington and Fairfield.\nTrains run between Fairfield and Richmond.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns. Buses replace some trains
+UID:62ce891e-3291-5674-b198-4aeceaaa8341
+URL:https://transportnsw.info/alerts/details#/ems-83697
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83178\n\nTuesday 29 and Wednesday 30 December\nNightly from 11:50PM to 1:30AM\, trains run to a changed timetable bet
 DTEND:20261229T143000Z
 DTSTART:20261229T125000Z

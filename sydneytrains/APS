@@ -10,6 +10,14 @@ UID:d99fff27-9482-51e4-9ea4-fc55ac713847
 URL:https://transportnsw.info/alerts/details#/ems-83596
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83719\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable\, with changed stopping patterns between Macarthur and Redfern via Sydenham\, and between Revesby and Central via Sydney Airport.\nChange at:\n-    Revesby for trains to Central via Sydney Airport\n-    Sydenham for metro services to the City\, or T4 Eastern Suburbs Line trains towards Bondi Junction.  \nExtra trains run during the morning and afternoon peak periods between Campbelltown and Sydenham.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nMonday and Tuesday\, nightly from 9:30PM to 1:30AM\, buses replace trains between Glenfield\, Sydenham and Central via Sydney Airport.\nTrains run between:\n- Macarthur and Liverpool\n- Glenfield and Central\, platforms 1-14 via Granville\n- Sydenham and Bondi Junction\nMajor trackwork on the City Circle may affect how you travel\nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns. You may need to change services. Buses replace some trains
+UID:b68c7134-1760-5426-aa7c-a53c54803366
+URL:https://transportnsw.info/alerts/details#/ems-83719
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83598\n\nSaturday 9 and Sunday 10 January \nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel to:\n- City stations use metro\, light rail\, local buses or walk\n- T1 North Shore Line use metro\, then change for a replacement bus\n- T4 Eastern Suburbs Line use replacement buses\, or metro for Martin Place\n- T4 Illawarra Line use metro or replacement buses to Sydenham\, then change for a train.\nTrackwork also affects trains on other lines.
 DTEND:20270110T125914Z
 DTSTART:20270108T150000Z
@@ -40,6 +48,14 @@ DTSTART:20270101T150000Z
 SUMMARY:Trains run to a changed timetable and stopping pattern. City Circle\, T4 and South Coast Line trackwork may affect how you travel
 UID:aaff97f6-e1da-51bd-95c3-2ef83f86b415
 URL:https://transportnsw.info/alerts/details#/ems-83230
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83721\n\nSaturday 9 and Sunday 10 January  \nBuses replace trains between Sydenham and Central.\nTrains run to a changed timetable between Macarthur and Sydenham\, or between Leppington and Central via Sydney Airport.\n Change at:\n-    Revesby for trains to Central via Sydney Airport\n-    Sydenham for metro services to the City\, or replacement buses towards Central.\nT4 Illawarra Line trains run between Waterfall or Cronulla and Sydenham only. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
+DTEND:20270110T125900Z
+DTSTART:20270107T150000Z
+SUMMARY:Buses replace trains between Sydenham and Central. City Circle trackwork may affect how you travel
+UID:334252dd-e5b4-5587-a115-42ad6e56203e
+URL:https://transportnsw.info/alerts/details#/ems-83721
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.

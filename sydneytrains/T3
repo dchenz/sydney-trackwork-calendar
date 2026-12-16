@@ -58,6 +58,14 @@ UID:9015a1ca-5c61-576d-bb8b-d474cc652998
 URL:https://transportnsw.info/alerts/details#/ems-82643
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83689\n\nSaturday 9 and Sunday 10 January   \nTrains run to a changed timetable between Liverpool and Central\, stopping at all stations between Lidcombe and Central.\nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
+DTEND:20270110T125900Z
+DTSTART:20270108T150000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern. City Circle trackwork may affect how you travel
+UID:98c6db54-318d-5924-8218-3da7b337c8a3
+URL:https://transportnsw.info/alerts/details#/ems-83689
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83631\n\nMonday 4 to Friday 8 January \nTrains run to a Saturday timetable\, with changed stopping patterns between:\n- Liverpool and North Sydney \n- Leppington and Bankstown. Use metro services between Bankstown and the City.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nWednesday and Thursday\, nightly from 9.40pm to 1.30am\, buses replace trains between Liverpool and Bankstown\, and between Bankstown and Lidcombe.\nUse metro services between Bankstown and the City\, or trains between Lidcombe and Central.\nTrains do not run between Liverpool and Lidcombe.\nBuses also replace T2 Leppington & Inner West Line trains between Leppington and Fairfield.\nMajor trackwork on the City Circle may affect how you travel\nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.
 DTEND:20270108T150031Z
 DTSTART:20270103T150000Z
