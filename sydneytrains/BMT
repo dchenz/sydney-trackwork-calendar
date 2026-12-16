@@ -2,6 +2,14 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83731\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable with changed stopping patterns. Extra trains run during peak periods.\n Your usual journey may change. You may need to change trains or use alternative transport.\n Consider travelling off-peak as services may be busy.\nMajor trackwork on the City Circle may also affect how you travel\nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns
+UID:db7a17c8-a17f-5e72-bbbb-3f414da03e49
+URL:https://transportnsw.info/alerts/details#/ems-83731
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83240\n\nSaturday 26 to Monday 28 December \nTrains run between Blue Mountains Line stations and Blacktown only\, due to trackwork between Parramatta and Lidcombe.\nChange at Penrith for express buses to Strathfield. Trains run between Strathfield and the City.\nT1 Western Line trains run between Penrith and Leppington only. Buses replace trains between Parramatta and Olympic Park.\nBathurst trains run to a changed timetable between Bathurst and Lithgow only.\nTrains from Blacktown to Blue Mountains Line stations run 30 minutes later than the normal timetable.\nIf travelling to Lithgow to connect with NSW TrainLink Regional Coaches call 132 232 to confirm departure times.\nMonday from 9.40am to 10pm\, buses replace all trains between Blacktown and Olympic Park.
 DTEND:20261228T150055Z
 DTSTART:20261225T150000Z

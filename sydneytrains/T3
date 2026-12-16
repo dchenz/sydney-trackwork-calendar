@@ -74,6 +74,14 @@ UID:d9e85a40-2da0-5d67-8e12-71071c0959fd
 URL:https://transportnsw.info/alerts/details#/ems-83631
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83741\n\nThursday 31 December\nTrains will not stop at Circular Quay station from 3PM until midnight on New Year’s Eve to safely manage crowds at surrounding harbour vantage points.\nThe nearest stations are Wynyard\, Martin Place and St James which are all within walking distance of the harbour.\nNote that buses will not run to Circular Quay from 12PM and light rail services will not run to Circular Quay from 2PM.\nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
+DTEND:20261231T125900Z
+DTSTART:20261231T040000Z
+SUMMARY:Circular Quay service changes for New Year’s Eve
+UID:4a3f339b-0ccf-552c-b7ce-13ea7e261242
+URL:https://transportnsw.info/alerts/details#/ems-83741
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
 DTEND:20270103T125948Z
 DTSTART:20270101T150000Z

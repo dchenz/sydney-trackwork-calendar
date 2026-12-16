@@ -50,6 +50,14 @@ UID:8f630ef4-d3b4-5a82-958d-5a61cc3fbaee
 URL:https://transportnsw.info/alerts/details#/ems-82628
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83745\n\nThursday 31 December\nTrains from the city will not stop at Milsons Point from 6PM until midnight on New Year’s Eve to safely manage large crowds at surrounding vantage points.  \nFrom 8:30PM to 9:20PM and from 11:30PM to 12:20AM\, trains in both directions will skip Milsons Point Station for crowd safety during the 9pm and midnight fireworks.\nCatch trains to North Sydney station instead and continue on foot for access to Milsons Point and Kirribilli vantage points.  \nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
+DTEND:20261231T132000Z
+DTSTART:20261231T070000Z
+SUMMARY:Milsons Point service changes for New Year’s Eve
+UID:3767729e-5979-56b2-8f36-520c76491d73
+URL:https://transportnsw.info/alerts/details#/ems-83745
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83602\n\nSaturday 9 and Sunday 10 January \nBuses replace trains between Gordon and Milsons Point\, also stopping at Crows Nest and Victoria Cross. Trains do not run between Milsons Point and Wynyard.\nUse metro services between Chatswood and the City or ferry services between Milsons Point and Circular Quay.\nTrains run to a changed timetable between Berowra and Gordon.\nSunday some late-night buses run between Chatswood and Wynyard.\nMajor trackwork in the City may also affect how you travel\nTrains do not run between Milsons Point and Central\, on the City Circle\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
 DTEND:20270110T125906Z
 DTSTART:20270108T150000Z

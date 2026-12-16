@@ -58,6 +58,14 @@ UID:02a8583c-d85d-566c-bed6-2faab1d25b4e
 URL:https://transportnsw.info/alerts/details#/ems-83153
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83741\n\nThursday 31 December\nTrains will not stop at Circular Quay station from 3PM until midnight on New Year’s Eve to safely manage crowds at surrounding harbour vantage points.\nThe nearest stations are Wynyard\, Martin Place and St James which are all within walking distance of the harbour.\nNote that buses will not run to Circular Quay from 12PM and light rail services will not run to Circular Quay from 2PM.\nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
+DTEND:20261231T125900Z
+DTSTART:20261231T040000Z
+SUMMARY:Circular Quay service changes for New Year’s Eve
+UID:4a3f339b-0ccf-552c-b7ce-13ea7e261242
+URL:https://transportnsw.info/alerts/details#/ems-83741
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83151\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, Inner West trains do not run. T1 Western or T9 Northern Line trains make extra stops at some stations between Parramatta and Central\, to a changed timetable.\nTrains run between Leppington and Olympic Park. Change trains at Lidcombe to continue your journey.\nYou will need to change trains if travelling to Museum\, St James or Circular Quay.
 DTEND:20261230T143021Z
 DTSTART:20261230T104000Z

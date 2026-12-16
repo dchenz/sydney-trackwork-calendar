@@ -26,6 +26,14 @@ UID:f93d36e3-2cee-58a1-9267-5c9fc47770db
 URL:https://transportnsw.info/alerts/details#/ems-83598
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83721\n\nSaturday 9 and Sunday 10 January  \nBuses replace trains between Sydenham and Central.\nTrains run to a changed timetable between Macarthur and Sydenham\, or between Leppington and Central via Sydney Airport.\n Change at:\n-    Revesby for trains to Central via Sydney Airport\n-    Sydenham for metro services to the City\, or replacement buses towards Central.\nT4 Illawarra Line trains run between Waterfall or Cronulla and Sydenham only. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
+DTEND:20270110T125900Z
+DTSTART:20270107T150000Z
+SUMMARY:Buses replace trains between Sydenham and Central. City Circle trackwork may affect how you travel
+UID:334252dd-e5b4-5587-a115-42ad6e56203e
+URL:https://transportnsw.info/alerts/details#/ems-83721
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83221\n\nTuesday 29 December \nFrom 9:30PM to 1:30AM\, trains via the Airport start and end at Central\, due to City Circle trackwork.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nT8 Airport & South Line trains do not run between Sydenham and the City. T4 Eastern Suburbs & Illawarra Line trains run between Sydenham and Bondi Junction\, making extra stops at St Peters and Erskineville.
 DTEND:20261229T143016Z
 DTSTART:20261229T103000Z
@@ -50,12 +58,12 @@ UID:aaff97f6-e1da-51bd-95c3-2ef83f86b415
 URL:https://transportnsw.info/alerts/details#/ems-83230
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83721\n\nSaturday 9 and Sunday 10 January  \nBuses replace trains between Sydenham and Central.\nTrains run to a changed timetable between Macarthur and Sydenham\, or between Leppington and Central via Sydney Airport.\n Change at:\n-    Revesby for trains to Central via Sydney Airport\n-    Sydenham for metro services to the City\, or replacement buses towards Central.\nT4 Illawarra Line trains run between Waterfall or Cronulla and Sydenham only. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
-DTEND:20270110T125900Z
-DTSTART:20270107T150000Z
-SUMMARY:Buses replace trains between Sydenham and Central. City Circle trackwork may affect how you travel
-UID:334252dd-e5b4-5587-a115-42ad6e56203e
-URL:https://transportnsw.info/alerts/details#/ems-83721
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83741\n\nThursday 31 December\nTrains will not stop at Circular Quay station from 3PM until midnight on New Year’s Eve to safely manage crowds at surrounding harbour vantage points.\nThe nearest stations are Wynyard\, Martin Place and St James which are all within walking distance of the harbour.\nNote that buses will not run to Circular Quay from 12PM and light rail services will not run to Circular Quay from 2PM.\nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
+DTEND:20261231T125900Z
+DTSTART:20261231T040000Z
+SUMMARY:Circular Quay service changes for New Year’s Eve
+UID:4a3f339b-0ccf-552c-b7ce-13ea7e261242
+URL:https://transportnsw.info/alerts/details#/ems-83741
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83118\n\nSaturday 2 and Sunday 3 January \nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\n\nTrackwork also affects trains on other lines.
