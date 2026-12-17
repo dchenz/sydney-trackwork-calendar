@@ -28,7 +28,7 @@ END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83721\n\nSaturday 9 and Sunday 10 January  \nBuses replace trains between Sydenham and Central.\nTrains run to a changed timetable between Macarthur and Sydenham\, or between Leppington and Central via Sydney Airport.\n Change at:\n-    Revesby for trains to Central via Sydney Airport\n-    Sydenham for metro services to the City\, or replacement buses towards Central.\nT4 Illawarra Line trains run between Waterfall or Cronulla and Sydenham only. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
 DTEND:20270110T125900Z
-DTSTART:20270107T150000Z
+DTSTART:20270108T150000Z
 SUMMARY:Buses replace trains between Sydenham and Central. City Circle trackwork may affect how you travel
 UID:334252dd-e5b4-5587-a115-42ad6e56203e
 URL:https://transportnsw.info/alerts/details#/ems-83721

@@ -10,6 +10,14 @@ UID:d0fc995c-26ea-5c97-854e-e96a9558676e
 URL:https://transportnsw.info/alerts/details#/ems-83234
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83830\n\nMonday 11 to Friday 15 January    \nTrains run to a Saturday timetable between Hornsby and Central\, platforms 1-14.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nMajor trackwork on the Sydney Harbour Bridge may affect how you travel.\nBuses replace trains between North Sydney and Wynyard. T1 North Shore Line trains run between Berowra and North Sydney.\n If travelling to:\n- T1 North Shore Line stations change trains at Hornsby. Metro services from Epping may be busier than usual.\n- City Circle stations change trains at Central.
+DTEND:20270115T150000Z
+DTSTART:20270110T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns
+UID:0536bb08-8edc-55be-8bf5-15c2bb90fa15
+URL:https://transportnsw.info/alerts/details#/ems-83830
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82665\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7:00AM Sunday\, buses replace trains between Rhodes and Central.\nTrains run to a changed timetable between Hornsby and Rhodes only.\nUse metro services between Epping and the City.
 DTEND:20261219T200038Z
 DTSTART:20261219T120000Z
