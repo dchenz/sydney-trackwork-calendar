@@ -57,12 +57,4 @@ SUMMARY:Trains run between South Coast Line stations and Hurstville only. Buses 
 UID:cd2ed468-d688-5905-b608-cfc8d67f14ea
 URL:https://transportnsw.info/alerts/details#/ems-83757
 END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82681\n\nSaturday 19 December \nFrom 7:30AM to 11:30AM\, at Stanwell Park and Coalcliff\, all trains leave from platform 1.\nFrom 12:00PM to 4:00PM\, at Coalcliff and Stanwell Park\, all trains leave from platform 2.
-DTEND:20261219T050000Z
-DTSTART:20261218T203000Z
-SUMMARY:At Stanwell Park and Coalcliff\, trains leave from different platforms
-UID:86da4bb6-5e41-572d-b6ef-0915edef472e
-URL:https://transportnsw.info/alerts/details#/ems-82681
-END:VEVENT
 END:VCALENDAR
