@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83189\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and reduced frequency\, every 30 minutes.
-DTEND:20270103T125937Z
-DTSTART:20270101T150000Z
-SUMMARY:Trains run to a changed timetable and reduced frequency
-UID:e31f56aa-12a7-5ea4-be1b-4518f9af5a6c
-URL:https://transportnsw.info/alerts/details#/ems-83189
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83182\n\nSaturday 26 to Monday 28 December \nBuses replace trains between Lidcombe and Olympic Park.\nTrains run to a changed timetable between:\n- Liverpool and Bankstown\n- Bankstown and Lidcombe\n- Olympic Park and the City\nChange at:\n- Bankstown for metro services to the City\, or\n- Lidcombe for buses to Olympic Park.
 DTEND:20261228T150039Z
 DTSTART:20261225T150000Z
@@ -42,19 +34,19 @@ UID:f928985a-5c4f-51e1-a258-4f7c84e473e9
 URL:https://transportnsw.info/alerts/details#/ems-83184
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82650\n\nSaturday 19 December\nFrom 6:30AM to 10:30AM\, trains run to a changed timetable and reduced frequency\, every 30 minutes.
-DTEND:20261218T233000Z
-DTSTART:20261218T193000Z
-SUMMARY:Trains run to a changed timetable and reduced frequency
-UID:b9ff4843-0132-5171-88fd-c5cccc35546b
-URL:https://transportnsw.info/alerts/details#/ems-82650
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82652\n\nSaturday 19 to Sunday 20 December \nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run to a changed timetable and reduced frequency\, every 30 minutes.
 DTEND:20261219T200024Z
 DTSTART:20261219T120000Z
 SUMMARY:Trains run to a changed timetable and reduced frequency
 UID:0deff8bb-7ff3-5b73-a433-39593bf65a50
 URL:https://transportnsw.info/alerts/details#/ems-82652
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83189\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and reduced frequency\, every 30 minutes.
+DTEND:20270103T125937Z
+DTSTART:20270101T150000Z
+SUMMARY:Trains run to a changed timetable and reduced frequency
+UID:e31f56aa-12a7-5ea4-be1b-4518f9af5a6c
+URL:https://transportnsw.info/alerts/details#/ems-83189
 END:VEVENT
 END:VCALENDAR
