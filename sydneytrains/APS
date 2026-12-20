@@ -74,14 +74,6 @@ UID:101d7421-5862-507d-b705-36919510cfeb
 URL:https://transportnsw.info/alerts/details#/ems-83118
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82660\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Glenfield and Sydenham.\nTrains run to a changed timetable between:\n- Macarthur and the City via Granville\n- Wolli Creek and Central via the Airport\n- Sydenham and the City\nExpress buses also run between International Airport\, Domestic Airport and Sydenham.\n\nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Macarthur and Olympic Park only. Buses replace trains between Olympic Park and Central.
-DTEND:20261219T200011Z
-DTSTART:20261219T120000Z
-SUMMARY:Buses replace trains between Glenfield and Sydenham
-UID:88d25fe8-f382-53b4-bfae-38bc8af7b51b
-URL:https://transportnsw.info/alerts/details#/ems-82660
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83116\n\nTuesday 29 December \nFrom 9:40PM to 1:30AM\, trains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nFor travel to T1 North Shore Line stations change at Wynyard or use metro services.\nL2 and L3 light rail services run between Central and Circular Quay.\nTrackwork also affects trains on other lines.
 DTEND:20261229T143034Z
 DTSTART:20261229T104000Z

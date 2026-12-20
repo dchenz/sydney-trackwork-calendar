@@ -50,14 +50,6 @@ UID:bb85f949-0566-518f-a210-f36e085b2ad1
 URL:https://transportnsw.info/alerts/details#/ems-83157
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82643\n\nSaturday 19 to Sunday 20 December \nFrom 11:00pm Saturday to 7am Sunday\, buses replace trains between Olympic Park and Central.\nReplacement buses do not leave from Lidcombe.\nTrains run to a changed timetable between Liverpool and Lidcombe only.\n\nYou may need to change services to continue your journey.
-DTEND:20261219T200051Z
-DTSTART:20261219T120000Z
-SUMMARY:Buses replace trains between Olympic Park and Central
-UID:9015a1ca-5c61-576d-bb8b-d474cc652998
-URL:https://transportnsw.info/alerts/details#/ems-82643
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83689\n\nSaturday 9 and Sunday 10 January   \nTrains run to a changed timetable between Liverpool and Central\, stopping at all stations between Lidcombe and Central.\nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
 DTEND:20270110T125900Z
 DTSTART:20270108T150000Z

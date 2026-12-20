@@ -34,14 +34,6 @@ UID:fcd55ee6-0387-57f0-ad20-65de6efcb5e9
 URL:https://transportnsw.info/alerts/details#/ems-83121
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83124\n\nTuesday 29 December \nFrom 9:40PM to 1:30AM\, trains run between Berowra and Wynyard only\, due to City Circle trackwork.\nUse metro services between Chatswood and the City or change at Wynyard for the light rail.\nTrains do not run between Wynyard and Central\, or on the City Circle.
-DTEND:20261229T143014Z
-DTSTART:20261229T104000Z
-SUMMARY:T1 North Shore Line: Trains run between Berowra and Wynyard only
-UID:225a3c32-d1d3-5e14-97ce-4ec8aa2dc425
-URL:https://transportnsw.info/alerts/details#/ems-83124
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83121\n\nMonday 21 and Tuesday 22 December \nNightly from 9:20PM to 1:30AM\, buses replace trains from Hornsby to Milsons Point.\nThe last train from Hornsby to the City leaves Hornsby at 21:12\, arriving Wynyard at 21:55.\n\nNightly from 9:50PM to 1:30AM\, buses replace trains from Milsons Point to Hornsby.\nThe last train to Hornsby leaves Wynyard at 21:52\, arriving Hornsby at 22:34.\nThe last train to Gordon leaves Wynyard at 21:55\, arriving Gordon at 22:23.\n\nTrains do not run between Milsons Point and Wynyard.\nUse metro services between Chatswood and the City.\nReplacement buses also stop at Crows Nest and Victoria Cross metro stations.\n\nT9 Northern Line trains run between Berowra or Hornsby and Central\, platforms 1-14.\nSome late-night buses run between T1 North Shore Line stations and Wynyard.
 DTEND:20261221T143000Z
 DTSTART:20261221T102000Z
@@ -50,12 +42,12 @@ UID:fcd55ee6-0387-57f0-ad20-65de6efcb5e9
 URL:https://transportnsw.info/alerts/details#/ems-83121
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82628\n\nSaturday 19 to Sunday 20 December\nFrom 11:00PM Saturday to 7am Sunday\, trains run between Berowra and Wynyard only.\nUse metro services between Chatswood and the City or change services at Wynyard to continue your journey.
-DTEND:20261219T200030Z
-DTSTART:20261219T120000Z
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83124\n\nTuesday 29 December \nFrom 9:40PM to 1:30AM\, trains run between Berowra and Wynyard only\, due to City Circle trackwork.\nUse metro services between Chatswood and the City or change at Wynyard for the light rail.\nTrains do not run between Wynyard and Central\, or on the City Circle.
+DTEND:20261229T143014Z
+DTSTART:20261229T104000Z
 SUMMARY:T1 North Shore Line: Trains run between Berowra and Wynyard only
-UID:8f630ef4-d3b4-5a82-958d-5a61cc3fbaee
-URL:https://transportnsw.info/alerts/details#/ems-82628
+UID:225a3c32-d1d3-5e14-97ce-4ec8aa2dc425
+URL:https://transportnsw.info/alerts/details#/ems-83124
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83745\n\nThursday 31 December\nTrains from the city will not stop at Milsons Point from 6PM until midnight on New Year’s Eve to safely manage large crowds at surrounding vantage points.  \nFrom 8:30PM to 9:20PM and from 11:30PM to 12:20AM\, trains in both directions will skip Milsons Point Station for crowd safety during the 9pm and midnight fireworks.\nCatch trains to North Sydney station instead and continue on foot for access to Milsons Point and Kirribilli vantage points.  \nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.

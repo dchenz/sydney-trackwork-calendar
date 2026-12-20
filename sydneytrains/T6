@@ -2,20 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83189\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and reduced frequency\, every 30 minutes.
+DTEND:20270103T125937Z
+DTSTART:20270101T150000Z
+SUMMARY:Trains run to a changed timetable and reduced frequency
+UID:e31f56aa-12a7-5ea4-be1b-4518f9af5a6c
+URL:https://transportnsw.info/alerts/details#/ems-83189
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83182\n\nSaturday 26 to Monday 28 December \nBuses replace trains between Lidcombe and Olympic Park.\nTrains run to a changed timetable between:\n- Liverpool and Bankstown\n- Bankstown and Lidcombe\n- Olympic Park and the City\nChange at:\n- Bankstown for metro services to the City\, or\n- Lidcombe for buses to Olympic Park.
 DTEND:20261228T150039Z
 DTSTART:20261225T150000Z
 SUMMARY:Buses replace trains between Lidcombe and Olympic Park
 UID:8e7aee00-ec2d-552d-ab7b-679ae6518ec9
 URL:https://transportnsw.info/alerts/details#/ems-83182
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83717\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable\, with changed stopping patterns between Bankstown and Lidcombe or Leppington.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nWednesday and Thursday\, nightly from 9:10PM to 1:30AM\, buses replace trains between Bankstown and Lidcombe.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Bankstown.\nUse metro services between Bankstown and the City\, or trains between Lidcombe and Central.
-DTEND:20270108T150000Z
-DTSTART:20270103T150000Z
-SUMMARY:Trains run between Bankstown and Lidcombe or Leppington. Buses replace some trains
-UID:29ccea13-f0b4-57d7-9108-838c2cfec8e5
-URL:https://transportnsw.info/alerts/details#/ems-83717
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83184\n\nTuesday 29 and Wednesday 30 December\nNightly from 10:00PM to 1:30AM\, trains run to a changed timetable and reduced frequency\, every 30 minutes.
@@ -34,19 +34,11 @@ UID:f928985a-5c4f-51e1-a258-4f7c84e473e9
 URL:https://transportnsw.info/alerts/details#/ems-83184
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82652\n\nSaturday 19 to Sunday 20 December \nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run to a changed timetable and reduced frequency\, every 30 minutes.
-DTEND:20261219T200024Z
-DTSTART:20261219T120000Z
-SUMMARY:Trains run to a changed timetable and reduced frequency
-UID:0deff8bb-7ff3-5b73-a433-39593bf65a50
-URL:https://transportnsw.info/alerts/details#/ems-82652
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83189\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and reduced frequency\, every 30 minutes.
-DTEND:20270103T125937Z
-DTSTART:20270101T150000Z
-SUMMARY:Trains run to a changed timetable and reduced frequency
-UID:e31f56aa-12a7-5ea4-be1b-4518f9af5a6c
-URL:https://transportnsw.info/alerts/details#/ems-83189
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83717\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable\, with changed stopping patterns between Bankstown and Lidcombe or Leppington.\nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nWednesday and Thursday\, nightly from 9:10PM to 1:30AM\, buses replace trains between Bankstown and Lidcombe.\nBuses also replace T3 Liverpool & Inner West Line trains between Liverpool and Bankstown.\nUse metro services between Bankstown and the City\, or trains between Lidcombe and Central.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run between Bankstown and Lidcombe or Leppington. Buses replace some trains
+UID:29ccea13-f0b4-57d7-9108-838c2cfec8e5
+URL:https://transportnsw.info/alerts/details#/ems-83717
 END:VEVENT
 END:VCALENDAR

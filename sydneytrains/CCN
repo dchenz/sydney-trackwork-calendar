@@ -10,14 +10,6 @@ UID:8cddc529-1f30-5355-b651-721891dab845
 URL:https://transportnsw.info/alerts/details#/ems-83747
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82675\n\nSaturday 19 to Sunday 20 December \nFrom 11:00PM Saturday to 7:00AM Sunday\, trains run between Central Coast & Newcastle Line stations and Hornsby only.\nT1 North Shore Line trains run between Hornsby and Wynyard\, and T9 Northern Line trains run between Hornsby and Rhodes only.\nBuses replace trains between Rhodes and Central.\nUse metro services between Epping or Chatswood and the City.
-DTEND:20261219T200030Z
-DTSTART:20261219T120000Z
-SUMMARY:Trains run between Central Coast & Newcastle Line stations and Hornsby only
-UID:c0788473-dfa8-51eb-8696-76a07ca50be2
-URL:https://transportnsw.info/alerts/details#/ems-82675
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83836\n\nMonday 11 to Friday 15 January    \nTrains run to a Saturday timetable between Central Coast & Newcastle Line stations and Central via Strathfield only. Extra trains run during peak periods.\nYour usual journey may change. You may need to change trains or use alternative transport.\n\n Consider travelling off-peak as services may be busy.\n\nMajor trackwork on the Sydney Harbour Bridge may affect how you travel.\nBuses replace trains between North Sydney and Wynyard. T1 North Shore Line trains run between Berowra and North Sydney only.\nIf travelling to:\n- T1 North Shore Line stations change trains at Hornsby. Metro services from Epping may be busier than normal.\n - City Circle stations change trains at Central\nPlan your trip before you travel for up-to-date real time information. You can also subscribe to planned trackwork alerts.
 DTEND:20270115T150000Z
 DTSTART:20270110T150000Z
