@@ -26,14 +26,6 @@ UID:23b95737-0fe0-5b94-97cf-057d040ae31a
 URL:https://transportnsw.info/alerts/details#/ems-83826
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-82648\n\nSaturday 19 and Sunday 20 December \nBuses replace trains between Leppington and Glenfield.\nTrains run to a changed timetable between Liverpool and Schofields.\nEarly morning and late-night trains run between Liverpool and Richmond.
-DTEND:20261220T125952Z
-DTSTART:20261218T150000Z
-SUMMARY:Buses replace trains between Leppington and Glenfield
-UID:9d5d0786-8bbb-5b4f-8407-9437bb36efd5
-URL:https://transportnsw.info/alerts/details#/ems-82648
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83178\n\nTuesday 29 and Wednesday 30 December\nNightly from 11:50PM to 1:30AM\, trains run to a changed timetable bet
 DTEND:20261230T143000Z
 DTSTART:20261230T125000Z
