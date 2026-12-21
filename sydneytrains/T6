@@ -18,6 +18,14 @@ UID:8e7aee00-ec2d-552d-ab7b-679ae6518ec9
 URL:https://transportnsw.info/alerts/details#/ems-83182
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-84062\n\nSaturday 16 and Sunday 17 January    \nTrains run to a changed timetable between Bankstown and Lidcombe or Leppington.\nBuses replace trains between Olympic Park and Strathfield. Replacement buses do not leave from Lidcombe.\n\n For travel to and from the City use:\n- Metro services between Bankstown and the City\n- Replacement buses between Olympic Park and Strathfield.\n\nSunday from 4am to 8am\, buses replace trains between Parramatta\, Lidcombe and Strathfield.\n\nPlan your trip before you travel for up-to-date real time information. You can also subscribe to planned trackwork alerts. \n \nBus routes\n1T7    Olympic Park\, express to Strathfield and return\n2T7    Olympic Park\, Flemington\, Homebush\, Strathfield and return Sunday from 4am to 8am\n7AT1    Parramatta\, all stations to Strathfield and return \n54T1    Parramatta\, express to Strathfield and return\n\nReplacement buses\nMost replacement buses are Opal-enabled. Tap on and off with a valid Opal or contactless card. Fines apply without a valid ticket.\nBikes aren’t allowed on replacement buses. Use a nearby bike shed or locker.\nServices may be delayed or cancelled due to driver shortages. We're working to minimise disruptions and keep your journey safe.
+DTEND:20270117T125900Z
+DTSTART:20270115T150000Z
+SUMMARY:Trains run between Bankstown and Lidcombe or Leppington. Buses replace trains between Olympic Park and Strathfield
+UID:e46321b4-ebaf-5dc0-899a-839b16d2ef23
+URL:https://transportnsw.info/alerts/details#/ems-84062
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83184\n\nTuesday 29 and Wednesday 30 December\nNightly from 10:00PM to 1:30AM\, trains run to a changed timetable and reduced frequency\, every 30 minutes.
 DTEND:20261230T143000Z
 DTSTART:20261230T110000Z

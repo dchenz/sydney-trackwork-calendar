@@ -66,6 +66,14 @@ UID:3bdb235a-70d0-5666-b735-4d0bd53ead4a
 URL:https://transportnsw.info/alerts/details#/ems-83723
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-84066\n\nSaturday 16 and Sunday 17 January    \nTrains run to a changed timetable between Hornsby and Central\, platforms 1-14\, and between Rhodes and the City Circle.\nIf travelling to T1 North Shore Line stations change trains at Hornsby\, or use metro services from Epping or Central. Buses replace trains between Gordon and Milsons Point.
+DTEND:20270117T125900Z
+DTSTART:20270115T150000Z
+SUMMARY:Trains run to a changed timetable and stopping pattern
+UID:27f2ff5c-a82a-57c5-ad16-117b71571cb3
+URL:https://transportnsw.info/alerts/details#/ems-84066
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83236\n\nWednesday 30 December \nFrom 9:40PM to 1:30AM\, trains run to a changed timetable and stop at all stations between Ashfield and Macdonaldtown.
 DTEND:20261230T143000Z
 DTSTART:20261230T104000Z
