@@ -19,27 +19,11 @@ URL:https://transportnsw.info/alerts/details#/ems-83830
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83232\n\nMonday 21 and Tuesday 22 December \nNightly from 9:10PM to 1:30AM\, trains run between Berowra or Hornsby and Central\, platforms 1-14 only.\nFor travel to T1 North Shore Line stations change at Hornsby for replacement buses or use metro services from Epping or Central to Victoria Cross\, Crows Nest or Chatswood\, then change for replacement buses.
-DTEND:20261221T143000Z
-DTSTART:20261221T101000Z
-SUMMARY:Trains run between Berowra or Hornsby and Central\, platforms 1-14 only
-UID:17525a72-173b-59bd-9835-4d37e2cc724e
-URL:https://transportnsw.info/alerts/details#/ems-83232
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83232\n\nMonday 21 and Tuesday 22 December \nNightly from 9:10PM to 1:30AM\, trains run between Berowra or Hornsby and Central\, platforms 1-14 only.\nFor travel to T1 North Shore Line stations change at Hornsby for replacement buses or use metro services from Epping or Central to Victoria Cross\, Crows Nest or Chatswood\, then change for replacement buses.
 DTEND:20261222T143000Z
 DTSTART:20261222T101000Z
 SUMMARY:Trains run between Berowra or Hornsby and Central\, platforms 1-14 only
 UID:17525a72-173b-59bd-9835-4d37e2cc724e
 URL:https://transportnsw.info/alerts/details#/ems-83232
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83745\n\nThursday 31 December\nTrains from the city will not stop at Milsons Point from 6PM until midnight on New Year’s Eve to safely manage large crowds at surrounding vantage points.  \nFrom 8:30PM to 9:20PM and from 11:30PM to 12:20AM\, trains in both directions will skip Milsons Point Station for crowd safety during the 9pm and midnight fireworks.\nCatch trains to North Sydney station instead and continue on foot for access to Milsons Point and Kirribilli vantage points.  \nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
-DTEND:20261231T132000Z
-DTSTART:20261231T070000Z
-SUMMARY:Milsons Point service changes for New Year’s Eve
-UID:3767729e-5979-56b2-8f36-520c76491d73
-URL:https://transportnsw.info/alerts/details#/ems-83745
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83238\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and stopping pattern between Hornsby and Ashfield only.\nChange at:\n- Epping for metro services to T1 North Shore Line stations or the City\n- Strathfield for express trains to Central\, or buses if travelling to stations between Summer Hill and Macdonaldtown.\nRemain on the train for Burwood\, Croydon or Ashfield.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
@@ -48,6 +32,14 @@ DTSTART:20270101T150000Z
 SUMMARY:Trains run to a changed timetable and stopping pattern. City Circle trackwork may also affect how you travel
 UID:97d62cbd-12bf-51c5-8b7a-96a97c3d307e
 URL:https://transportnsw.info/alerts/details#/ems-83238
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83745\n\nThursday 31 December\nTrains from the city will not stop at Milsons Point from 6PM until midnight on New Year’s Eve to safely manage large crowds at surrounding vantage points.  \nFrom 8:30PM to 9:20PM and from 11:30PM to 12:20AM\, trains in both directions will skip Milsons Point Station for crowd safety during the 9pm and midnight fireworks.\nCatch trains to North Sydney station instead and continue on foot for access to Milsons Point and Kirribilli vantage points.  \nFor more details on additional transport services and changes\, visit the Sydney New Year’s Eve event page.
+DTEND:20261231T132000Z
+DTSTART:20261231T070000Z
+SUMMARY:Milsons Point service changes for New Year’s Eve
+UID:3767729e-5979-56b2-8f36-520c76491d73
+URL:https://transportnsw.info/alerts/details#/ems-83745
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83727\n\nSaturday 9 and Sunday 10 January   \nTrains run to a changed timetable between Hornsby and Central\, platforms 1-14.\nIf travelling to T1 North Shore Line stations change trains at Hornsby or use metro services from Epping or Central.\nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.

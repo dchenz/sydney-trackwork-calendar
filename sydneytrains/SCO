@@ -74,14 +74,6 @@ UID:0e4e04b9-0162-51bc-9cd9-d368fc1bc0d2
 URL:https://transportnsw.info/alerts/details#/ems-83254
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83250\n\nMonday 21 December \nFrom 11:40PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between South Coast Line stations and Central\, platforms 1-14.
-DTEND:20261221T143006Z
-DTSTART:20261221T124000Z
-SUMMARY:Buses replace trains between Central and Bondi Junction
-UID:38fd45bc-0c39-5aca-9c49-5c170fc2c112
-URL:https://transportnsw.info/alerts/details#/ems-83250
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83757\n\nSaturday 9 and Sunday 10 January    \nTrains run to a changed timetable between South Coast Line stations and Hurstville only. Change trains to continue your journey.\nBuses replace trains between Sydenham\, Central and Bondi Junction.\nT4 Illawarra Line trains run between Waterfall or Cronulla and Sydenham.\nChange at:\n-     Wolli Creek for trains to Central via Sydney Airport\n-    Sydenham for metro services to Central\, Martin Place or Gadigal (Town Hall)\, or buses to St Peters\, Erskineville or Redfern\n-     Central for buses to Kings Cross and Edgecliff\, or metro services to Martin Place\n-    Gadigal for express buses from Town Hall to Bondi Junction\nReplacement buses do not leave from Martin Place Station\, use metro services. \nMajor trackwork in the City may also affect how you travel\nTrains do not run on the City Circle\, between Central and Gordon\, or between Sydenham and Bondi Junction.\nFor travel in the City use metro\, light rail\, local buses or walk.
 DTEND:20270110T125900Z
 DTSTART:20270108T150000Z

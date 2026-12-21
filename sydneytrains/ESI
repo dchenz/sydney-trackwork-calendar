@@ -50,14 +50,6 @@ UID:b6fbfe78-6a8a-5b38-bb21-65cb2de52e1b
 URL:https://transportnsw.info/alerts/details#/ems-83691
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83166\n\nMonday 21 December \nFrom 11:40PM to 1:30AM\, buses replace trains between Central and Bondi Junction\, but do not stop at Martin Place.\nTrains run to a changed timetable between Cronulla\, Waterfall and Central\, platforms 1-14.\nUse metro services between Sydenham or Central and Martin Place.\n\nThe last train leaves Bondi Junction at 23:55\, arriving Waterfall at 01:03.
-DTEND:20261221T143021Z
-DTSTART:20261221T124000Z
-SUMMARY:Buses replace trains between Central and Bondi Junction
-UID:6900f8b2-04ba-5307-b9f7-34bd5f50e997
-URL:https://transportnsw.info/alerts/details#/ems-83166
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-84053\n\nSaturday 16 and Sunday 17 January  \nDaily from 6:30AM to 12:15PM\, trains run to a changed timetable and stopping pattern.\nSome trains start or end at Hurstville or Sutherland\, and you may need to change trains.\nTrains may leave from different platforms\, check indicator screens before boarding.
 DTEND:20270116T011500Z
 DTSTART:20270115T193000Z
