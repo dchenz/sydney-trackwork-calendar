@@ -18,14 +18,6 @@ UID:0536bb08-8edc-55be-8bf5-15c2bb90fa15
 URL:https://transportnsw.info/alerts/details#/ems-83830
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83232\n\nMonday 21 and Tuesday 22 December \nNightly from 9:10PM to 1:30AM\, trains run between Berowra or Hornsby and Central\, platforms 1-14 only.\nFor travel to T1 North Shore Line stations change at Hornsby for replacement buses or use metro services from Epping or Central to Victoria Cross\, Crows Nest or Chatswood\, then change for replacement buses.
-DTEND:20261222T143000Z
-DTSTART:20261222T101000Z
-SUMMARY:Trains run between Berowra or Hornsby and Central\, platforms 1-14 only
-UID:17525a72-173b-59bd-9835-4d37e2cc724e
-URL:https://transportnsw.info/alerts/details#/ems-83232
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83238\n\nSaturday 2 and Sunday 3 January \nTrains run to a changed timetable and stopping pattern between Hornsby and Ashfield only.\nChange at:\n- Epping for metro services to T1 North Shore Line stations or the City\n- Strathfield for express trains to Central\, or buses if travelling to stations between Summer Hill and Macdonaldtown.\nRemain on the train for Burwood\, Croydon or Ashfield.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.
 DTEND:20270103T125929Z
 DTSTART:20270101T150000Z

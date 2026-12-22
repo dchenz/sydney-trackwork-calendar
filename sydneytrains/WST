@@ -50,14 +50,6 @@ UID:a08e71bd-6185-50ba-a2f2-ab8713e5fd85
 URL:https://transportnsw.info/alerts/details#/ems-83812
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83130\n\nMonday 21 and Tuesday 22 December \nNightly from 9:50PM to 1:30AM\, trains run between Penrith and Central\, platforms 1-14 only\, due to T1 North Shore Line trackwork.\nIf travelling to T1 North Shore Line stations use metro services to Victoria Cross\, Crows Nest or Chatswood then change for replacement buses.
-DTEND:20261222T143000Z
-DTSTART:20261222T105000Z
-SUMMARY:T1 Western Line: Trains run to a changed timetable and stopping pattern
-UID:b7f43696-d32f-58b2-b53a-490ad04a5727
-URL:https://transportnsw.info/alerts/details#/ems-83130
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83144\n\nSaturday 2 and Sunday 3 January\nTrains run to a changed timetable and stopping pattern between:\n- Richmond and Liverpool. Change at Parramatta for trains towards Central\n- Penrith and Central\, platforms 1-14 only\, making an extra stop at Burwood.\nCity Circle trackwork may also affect how you travel\nTrains do not run on the City Circle\, or between Central and Wynyard.\nFor travel in the City use T4 Eastern Suburbs Line trains\, metro\, light rail\, local buses or walk.\nT1 North Shore Line trains start from Wynyard.
 DTEND:20270103T125939Z
 DTSTART:20270101T150000Z
