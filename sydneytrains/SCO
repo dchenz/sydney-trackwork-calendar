@@ -10,14 +10,6 @@ UID:915f99c7-3008-578a-b768-ebd1f5bdd969
 URL:https://transportnsw.info/alerts/details#/ems-83258
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83252\n\nSaturday 26 December \nFrom 7:30AM to 11:30AM\, at Waterfall and Helensburgh\, all trains leave from platform 1.\nFrom 12:00PM to 4:00PM\, at Helensburgh and Waterfall\, all trains leave from platform 2.
-DTEND:20261226T050000Z
-DTSTART:20261225T203000Z
-SUMMARY:At Waterfall and Helensburgh\, trains leave from different platforms
-UID:685179a4-58bf-554d-9016-2d1dcf25e188
-URL:https://transportnsw.info/alerts/details#/ems-83252
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:https://transportnsw.info/alerts/details#/ems-84072\n\nSaturday 16 and Sunday 17 January    \nDaily from 6:30AM to 12:15PM\, some trains make extra stops between Sutherland and Hurstville.\nPlan your trip before you travel for up-to-date real time information. You can also subscribe to planned trackwork alerts.
 DTEND:20270116T011500Z
 DTSTART:20270115T193000Z
