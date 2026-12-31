@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83743\n\nSaturday 9 January \nFrom 5:30AM to 11:10AM\, at Hawkesbury River\, all trains leave from platform 2.\nTrains towards Hornsby do not stop at Cowan.\nBuses run from Hawkesbury River to Cowan\, and from Cowan to Berowra\, in that direction only.\nIf travelling to Cowan\, change at Hawkesbury River for a bus.\nAt Cowan\, catch a bus to Berowra then change for a train to continue your journey.\nTrains towards Gosford continue to stop at Cowan.
+DTEND:20270109T001000Z
+DTSTART:20270108T183000Z
+SUMMARY:At Hawkesbury River\, trains leave from different platforms.  If travelling to Cowan you may need to change at Hawkesbury River for a bus
+UID:04b4801b-6bf4-51b3-9293-66650d25b680
+URL:https://transportnsw.info/alerts/details#/ems-83743
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83747\n\nSunday 10 January \nFrom 5:50AM to 11:00AM\, at Cowan and Hawkesbury River\, all trains leave from platform 1.
+DTEND:20270110T000000Z
+DTSTART:20270109T185000Z
+SUMMARY:At Cowan and Hawkesbury River\, trains may leave from different platforms
+UID:8cddc529-1f30-5355-b651-721891dab845
+URL:https://transportnsw.info/alerts/details#/ems-83747
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83737\n\nMonday 4 to Friday 8 January   \nTrains run to a Saturday timetable between Central Coast & Newcastle Line stations and Central\, platforms 1-14\, via Strathfield only. Extra trains run during peak periods. \nYour usual journey may change. You may need to change trains or use alternative transport.\nConsider travelling off-peak as services may be busy.\nIf travelling to:\n- T1 North Shore Line stations change trains at Hornsby. Metro services from Epping may be busier than normal.\n      - City stations change trains at Central.\nMajor trackwork on the City Circle may also affect how you travel\nTrains do not run to Circular Quay\, St James or Museum. Use light rail\, local buses or walk.\nTrains continue to run between Central\, Town Hall\, Wynyard and T1 North Shore Line stations.
+DTEND:20270108T150000Z
+DTSTART:20270103T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns
+UID:92965001-5c37-578d-bb91-7e1779e3a605
+URL:https://transportnsw.info/alerts/details#/ems-83737
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:https://transportnsw.info/alerts/details#/ems-83836\n\nMonday 11 to Friday 15 January    \nTrains run to a Saturday timetable between Central Coast & Newcastle Line stations and Central via Strathfield only. Extra trains run during peak periods.\nYour usual journey may change. You may need to change trains or use alternative transport.\n\n Consider travelling off-peak as services may be busy.\n\nMajor trackwork on the Sydney Harbour Bridge may affect how you travel.\nBuses replace trains between North Sydney and Wynyard. T1 North Shore Line trains run between Berowra and North Sydney only.\nIf travelling to:\n- T1 North Shore Line stations change trains at Hornsby. Metro services from Epping may be busier than normal.\n - City Circle stations change trains at Central\nPlan your trip before you travel for up-to-date real time information. You can also subscribe to planned trackwork alerts.
+DTEND:20270115T150000Z
+DTSTART:20270110T150000Z
+SUMMARY:Trains run to a Saturday timetable with changed stopping patterns. Major trackwork on the Sydney Harbour Bridge may affect how you travel
+UID:64657c83-b1b8-55e4-aaca-72f3084f9eb7
+URL:https://transportnsw.info/alerts/details#/ems-83836
+END:VEVENT
+END:VCALENDAR
